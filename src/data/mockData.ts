@@ -1,6 +1,6 @@
 import { Country, Programme, Project, NewsArticle, StoryOfChange, Partner, Opportunity } from '../types';
 
-export const INITIAL_COUNTRIES: Country[] = [
+const DEMO_COUNTRIES: Country[] = [
   {
     id: 'c-sl',
     name: 'Sierra Leone',
@@ -134,7 +134,7 @@ export const INITIAL_COUNTRIES: Country[] = [
   }
 ];
 
-export const INITIAL_PROGRAMMES: Programme[] = [
+const DEMO_PROGRAMMES: Programme[] = [
   {
     id: 'prog-1',
     title: 'Youth Entrepreneurship and Economic Empowerment',
@@ -298,7 +298,7 @@ export const INITIAL_PROGRAMMES: Programme[] = [
   }
 ];
 
-export const INITIAL_PROJECTS: Project[] = [
+const DEMO_PROJECTS: Project[] = [
   {
     id: 'proj-1',
     title: 'Freetown Green Youth Agribusiness Initiative',
@@ -373,7 +373,7 @@ export const INITIAL_PROJECTS: Project[] = [
   }
 ];
 
-export const INITIAL_NEWS: NewsArticle[] = [
+const DEMO_NEWS: NewsArticle[] = [
   {
     id: 'news-1',
     title: 'GYNED Launches Pan-African Youth Development Agenda 2030 in Freetown',
@@ -415,7 +415,7 @@ export const INITIAL_NEWS: NewsArticle[] = [
   }
 ];
 
-export const INITIAL_STORIES: StoryOfChange[] = [
+const DEMO_STORIES: StoryOfChange[] = [
   {
     id: 'story-1',
     title: 'From Unemployment to Agribusiness Employer: The Journey of Mariatu Sesay',
@@ -444,7 +444,7 @@ export const INITIAL_STORIES: StoryOfChange[] = [
   }
 ];
 
-export const INITIAL_PARTNERS: Partner[] = [
+const DEMO_PARTNERS: Partner[] = [
   { id: 'p-1', name: 'Government of Sierra Leone (Ministry of Youth Affairs)', category: 'Government', logoUrl: 'https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=300&q=80', countryScope: 'Sierra Leone' },
   { id: 'p-2', name: 'ECOWAS Youth Directorate', category: 'Development Partner', logoUrl: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=300&q=80', countryScope: 'West Africa' },
   { id: 'p-3', name: 'Mastercard Foundation (Network Partner)', category: 'Donor', logoUrl: 'https://images.unsplash.com/photo-1554415707-6e8cfc93fe23?auto=format&fit=crop&w=300&q=80', countryScope: 'International' },
@@ -452,7 +452,7 @@ export const INITIAL_PARTNERS: Partner[] = [
   { id: 'p-5', name: 'University of Sierra Leone', category: 'Academic', logoUrl: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=300&q=80', countryScope: 'Sierra Leone' }
 ];
 
-export const INITIAL_OPPORTUNITIES: Opportunity[] = [
+const DEMO_OPPORTUNITIES: Opportunity[] = [
   {
     id: 'opp-1',
     title: 'Senior M&E Specialist - Pan-African Programmes',
@@ -481,3 +481,12 @@ export const IMPACT_STATS = {
   developmentPartners: 42,
   yearsOfOperation: 10
 };
+
+// Design fixtures only; not approved GYNED records. Never render in production.
+export const INITIAL_COUNTRIES: Country[] = import.meta.env.DEV ? DEMO_COUNTRIES : [];
+export const INITIAL_PROGRAMMES: Programme[] = import.meta.env.DEV ? DEMO_PROGRAMMES : [];
+export const INITIAL_PROJECTS: Project[] = import.meta.env.DEV ? DEMO_PROJECTS : [];
+export const INITIAL_NEWS: NewsArticle[] = import.meta.env.DEV ? DEMO_NEWS : [];
+export const INITIAL_STORIES: StoryOfChange[] = import.meta.env.DEV ? DEMO_STORIES : [];
+export const INITIAL_PARTNERS: Partner[] = import.meta.env.DEV ? DEMO_PARTNERS : [];
+export const INITIAL_OPPORTUNITIES: Opportunity[] = import.meta.env.DEV ? DEMO_OPPORTUNITIES : [];
