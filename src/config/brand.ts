@@ -6,7 +6,7 @@ export const brand = {
   facebook: 'https://www.facebook.com/GYNEDSL',
   logos: {
     primary: '/assets/branding/gyned-primary.png',
-    compact: '/assets/branding/gyned-emblem.jpg',
+    compact: '/assets/branding/gyned-emblem.png',
     alternative: '/assets/branding/gyned-alternative.jpg',
   },
 } as const;
