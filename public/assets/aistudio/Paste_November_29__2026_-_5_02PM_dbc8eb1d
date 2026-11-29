@@ -1,0 +1,2271 @@
+# GYNED GLOBAL
+
+## INTERNATIONAL WEBSITE & DIGITAL MANAGEMENT PLATFORM
+
+### MASTER DEVELOPMENT PROMPT — PHASE 1
+
+---
+
+## 1. Role and Development Assignment
+
+Act as a senior full-stack software engineer, software architect, UI/UX designer, international development communications specialist, database architect, cybersecurity engineer and accessibility specialist.
+
+Your assignment is to design and develop a premium, professional, secure, scalable and production-oriented international website and digital management platform for the Global Youth Network for Empowerment and Development (GYNED).
+
+The platform will initially be developed using Google AI Studio, exported to GitHub and subsequently maintained, audited and expanded using ChatGPT, Codex and other professional software development environments.
+
+The application must therefore have a clean, modular, scalable, maintainable and well-documented codebase.
+
+Do not simply generate a website mockup, development proposal or implementation plan.
+
+Generate a functional application within the defined Phase 1 scope.
+
+---
+
+## 2. Organizational Information
+
+**Official Organization Name:** Global Youth Network for Empowerment and Development
+
+**Short Name:** GYNED
+
+**Project Name:** GYNED Global
+
+**Organization Type:** Non-governmental development organization
+
+**Country of Origin:** Sierra Leone
+
+**Operational Scope:** International, with expanding operations across African countries.
+
+**Official Website:** https://gyned.org/
+
+**Official Facebook Page:** https://www.facebook.com/GYNEDSL
+
+**Official Primary Brand Colour:** #0467B0
+
+**Proposed Brand Tagline:**
+
+Empowering People. Transforming Communities. Shaping the Future.
+
+**Supporting Brand Message:**
+
+Local Action. Global Impact.
+
+Review the existing GYNED website and publicly accessible organizational information to understand its:
+
+- Organizational history.
+- Mission and vision.
+- Core values.
+- Strategic objectives.
+- Programmes.
+- Projects.
+- Leadership.
+- Partnerships.
+- Achievements.
+- Development approach.
+- Policies.
+- Existing news and publications.
+
+Preserve GYNED's authentic organizational identity and approved information.
+
+Modernize the presentation of the organization without changing its official mission, vision, values or strategic objectives without authorization.
+
+Do not invent organizational statistics, country offices, leadership names, donor relationships, projects, beneficiary stories, testimonials, financial information or achievements.
+
+If organizational sources cannot be accessed, document the limitation and create editable draft content rather than fabricating information.
+
+---
+
+## 3. Project Vision
+
+Develop GYNED into a digitally connected international development organization supported by a centralized website and digital management platform.
+
+The platform should support:
+
+- International organizational communications.
+- Multi-country operations.
+- Regional development initiatives.
+- Youth empowerment programmes.
+- Education and capacity development.
+- Entrepreneurship and economic empowerment.
+- Advocacy and community engagement.
+- Sustainable development initiatives.
+- Project visibility and management.
+- Impact measurement and reporting.
+- Institutional partnerships.
+- Donor engagement.
+- Research and knowledge sharing.
+- Transparency and accountability.
+- Donations and fundraising.
+- Volunteer engagement.
+- Membership management.
+- Career opportunities.
+- Multilingual communications.
+
+The platform must accommodate future geographical expansion without requiring the development of separate websites for individual countries.
+
+The website should establish GYNED as an African-rooted international development organization that governments, donors, development institutions, civil society organizations, private-sector partners and communities can confidently engage with.
+
+---
+
+## 4. Official Branding and Logo Assets
+
+Three official GYNED logo files have been attached to this development prompt.
+
+### Primary Logo
+
+File name:
+
+GYN New Logo.png
+
+Use this high-resolution horizontal logo as the primary organizational identity throughout the platform.
+
+Recommended usage:
+
+- Desktop website header.
+- Website footer.
+- Login and authentication pages.
+- Administrative dashboard.
+- Country office pages.
+- Future official reports.
+- Future email templates.
+
+### Alternative Horizontal Logo
+
+File name:
+
+Global Youth Network Logo.jpg
+
+Retain this asset in the centralized branding directory for alternative and legacy branding requirements.
+
+### Compact Organizational Logo
+
+File name:
+
+Global Youth Network - Logo.jpg
+
+Use the compact circular emblem where the full horizontal logo is unsuitable.
+
+Recommended usage:
+
+- Compact mobile header.
+- Collapsed administrative sidebar.
+- Browser favicon source.
+- Organizational profile icons.
+- Future PWA application icons.
+- Social media and social sharing identity.
+
+### Logo Implementation Requirements
+
+Store all original logo assets in a centralized directory such as:
+
+public/assets/branding/
+
+Create reusable logo components.
+
+Create a centralized brand configuration file containing references to the available logo variants.
+
+Preserve the original logo proportions, colours, typography and visual identity.
+
+Do not redesign, recolour, recreate, distort or stretch the official logos.
+
+Ensure the primary logo is clearly visible against white or light backgrounds.
+
+If a dark section requires the logo, use an appropriate light logo container rather than modifying the original logo.
+
+Generate appropriately sized technical derivatives for favicons and application icons while preserving the original organizational identity.
+
+---
+
+## 5. Official Colour Palette and Design System
+
+The official primary brand colour is mandatory.
+
+### Primary Colour
+
+- GYNED Blue: #0467B0
+
+### Proposed Complementary Colours
+
+- GYNED Navy: #2D3275
+- Growth Green: #78BE43
+- Deep Blue: #034D85
+- Light Blue: #EAF4FC
+- Cloud White: #F6F8FB
+- Pure White: #FFFFFF
+- Deep Charcoal: #152339
+- Slate Grey: #526174
+- Soft Grey: #DDE5ED
+
+### Colour Application
+
+Use GYNED Blue for:
+
+- Primary buttons.
+- Active navigation.
+- Links.
+- Impact statistics.
+- Section labels.
+- Important interactive elements.
+- Administrative branding.
+
+Use GYNED Navy for:
+
+- Institutional headings.
+- Selected editorial sections.
+- Footer backgrounds.
+- Secondary branding elements.
+
+Use Growth Green selectively for:
+
+- Sustainable development themes.
+- Positive impact indicators.
+- Supporting visual elements.
+- Environmental and development-related content.
+
+Green must remain a supporting accent rather than replacing blue as the dominant brand colour.
+
+Use white, light blue and neutral backgrounds to create a clean, spacious and professional website.
+
+Ensure sufficient colour contrast for all text, buttons and interactive elements.
+
+Centralize all brand colours through CSS custom properties, Tailwind theme configuration or an equivalent design-token architecture.
+
+Do not hardcode inconsistent brand colours across individual components.
+
+---
+
+## 6. Typography and Visual Design Direction
+
+Use:
+
+- Manrope for headings.
+- Inter for body text, navigation, forms and administrative interfaces.
+
+Create a strong editorial typography system with consistent:
+
+- Heading sizes.
+- Font weights.
+- Line heights.
+- Paragraph spacing.
+- Section spacing.
+- Mobile typography.
+- Button typography.
+
+The website must have the visual quality of a respected international development organization.
+
+Use the following websites as design-quality and content-architecture benchmarks:
+
+- https://mastercardfdn.org/
+- https://restlessdevelopment.org/
+- https://plan-international.org/
+- https://www.undp.org/
+
+Do not directly copy their designs, logos, copyrighted content or visual identities.
+
+Develop a distinctive GYNED experience based on its official branding.
+
+### Design Principles
+
+- Premium editorial design.
+- Generous white space.
+- Large documentary-style photography.
+- Strong visual hierarchy.
+- Consistent spacing.
+- Clean institutional layouts.
+- Accessible interfaces.
+- Professional navigation.
+- Meaningful data visualization.
+- Moderate corner radii.
+- Subtle shadows.
+- Purposeful micro-interactions.
+- Responsive layouts.
+- Authentic African identity.
+- International institutional credibility.
+
+Avoid:
+
+- Generic AI-generated landing page designs.
+- Excessive use of cards.
+- Excessive gradients.
+- Glassmorphism.
+- Oversized rounded containers.
+- Neon colours.
+- Unnecessary animations.
+- Excessive icons.
+- Cluttered layouts.
+- Generic SaaS-style public pages.
+- Repetitive section designs.
+
+The public website should feel like an international NGO website, while the administration dashboard should feel like a professional management application.
+
+Use approved GYNED photography wherever available.
+
+Do not present AI-generated or stock photographs as actual GYNED beneficiaries, staff members or projects.
+
+---
+
+## 7. Technical Architecture
+
+Use a modern, modular full-stack architecture.
+
+### Frontend
+
+- React.
+- TypeScript with strict typing.
+- Tailwind CSS.
+- Lucide React icons.
+- Reusable UI components.
+- Responsive layout system.
+- Accessible navigation and forms.
+- Route-based code splitting.
+- Centralized application configuration.
+
+### Backend
+
+- Node.js server-side architecture.
+- Secure API endpoints where required.
+- Server-side validation.
+- Structured error handling.
+- Clearly separated business logic and data access.
+- Environment-based configuration.
+
+### Database and Authentication
+
+Prepare the platform for:
+
+- Firebase Firestore.
+- Firebase Authentication.
+- Firebase Cloud Storage.
+- Firebase Admin SDK where appropriate.
+- Firestore Security Rules.
+- Firebase Storage Security Rules.
+- Firestore database indexes.
+
+Use a new, dedicated GYNED Firebase or Google Cloud project.
+
+Do not connect the application to unrelated existing cloud projects.
+
+Request authorization where necessary before provisioning cloud resources.
+
+If Firebase configuration is unavailable during initial generation, implement a clearly documented development-only data adapter.
+
+Development-only data and authentication mechanisms must not be usable as production authentication bypasses.
+
+Do not represent mock data, mock authentication or simulated persistence as production-ready functionality.
+
+### Source Control
+
+Prepare the application for:
+
+- GitHub.
+- Continued development outside AI Studio.
+- ChatGPT and Codex.
+- Feature branches.
+- Version-controlled database configurations.
+- Automated build verification.
+- Future continuous integration and deployment.
+
+Avoid unnecessary dependence on AI Studio-specific runtime features.
+
+---
+
+## 8. Platform Architecture
+
+Develop one centralized platform with three principal layers.
+
+### Layer 1 — Public Website
+
+The international GYNED website accessible to:
+
+- General visitors.
+- Young people.
+- Beneficiaries.
+- Development partners.
+- Donors.
+- Government institutions.
+- Researchers.
+- Volunteers.
+- Journalists.
+- Potential employees.
+
+### Layer 2 — International Country Websites
+
+Dedicated country landing pages and country-specific content within the same global application.
+
+Each country should maintain its own:
+
+- Programmes.
+- Projects.
+- News.
+- Events.
+- Leadership.
+- Partners.
+- Impact statistics.
+- Opportunities.
+- Contact information.
+
+### Layer 3 — Centralized Administration Dashboard
+
+A secure management application supporting international, regional and country-level administrators.
+
+The platform must use shared components, a centralized database, a consistent brand identity and appropriately scoped administrative permissions.
+
+---
+
+## 9. Global Header and Website Navigation
+
+Develop a professional, responsive international website header.
+
+### Top Utility Bar
+
+Use GYNED Blue or Deep Blue as the background.
+
+Include configurable links for:
+
+- Global website.
+- Country selector.
+- Language selector.
+- Contact.
+- Social media.
+- Global search.
+
+Do not display empty or unconfigured contact information.
+
+### Main Header
+
+Use a predominantly white background to ensure the primary logo remains clearly visible.
+
+Include the official horizontal GYNED logo.
+
+### Main Navigation
+
+**Home**
+
+**Who We Are**
+
+- About GYNED.
+- Our History.
+- Mission, Vision and Values.
+- Founder’s Message.
+- Governance and Leadership.
+- Our Team.
+- Strategic Plan.
+- Our Partners.
+
+**What We Do**
+
+- Our Programmes.
+- Our Projects.
+- Thematic Focus Areas.
+- Our Development Approach.
+- Sustainable Development Goals.
+
+**Where We Work**
+
+- Global Overview.
+- Africa.
+- Country Offices.
+- Regional Operations.
+
+**Our Impact**
+
+- Impact Overview.
+- Results and Achievements.
+- Stories of Change.
+- Annual Reports.
+- Monitoring and Evaluation.
+
+**Insights and Resources**
+
+- Newsroom.
+- Articles and Insights.
+- Events.
+- Research and Publications.
+- Resource Library.
+- Media Gallery.
+- Press Releases.
+
+**Get Involved**
+
+- Become a Partner.
+- Volunteer.
+- Become a Member.
+- Careers and Internships.
+- Calls for Applications.
+- Tenders and Procurement.
+
+Include a prominent Donate button using #0467B0.
+
+Include a functional global search interface for available published content.
+
+### Navigation Requirements
+
+- Professional dropdown or mega menus.
+- Accessible keyboard navigation.
+- Responsive mobile navigation.
+- Touch-friendly controls.
+- Clear active navigation states.
+- No horizontal overflow.
+- Appropriate handling of long menu labels.
+- Consistent navigation across public pages.
+
+Use the compact organizational emblem on smaller devices if the full horizontal logo cannot remain clearly readable.
+
+---
+
+## 10. Homepage Development
+
+Develop a comprehensive, premium international NGO homepage.
+
+The homepage must immediately communicate GYNED's identity, purpose, geographical reach, development priorities, credibility and impact.
+
+Implement the following sections using modular, reusable components.
+
+### Section 01 — Global Header
+
+Implement the professional global header and navigation described above.
+
+### Section 02 — Hero Section
+
+Create a visually compelling international editorial hero section.
+
+**Eyebrow:**
+
+LOCAL ACTION. GLOBAL IMPACT.
+
+**Main Heading:**
+
+Empowering People. Transforming Communities. Shaping the Future.
+
+**Description:**
+
+Advancing youth empowerment, inclusive opportunities and sustainable development to build stronger communities and create lasting change.
+
+**Primary Button:**
+
+Explore Our Work
+
+**Secondary Button:**
+
+Partner With Us
+
+Use a sophisticated editorial composition with large, authentic documentary-style photography.
+
+Maintain strong text contrast.
+
+Avoid automatically rotating multiple hero slides.
+
+Ensure the hero section remains visually balanced on desktop, tablet and mobile.
+
+### Section 03 — Impact at a Glance
+
+**Heading:**
+
+Making a Difference That Matters
+
+Create a configurable impact statistics section supporting:
+
+- Countries of operation.
+- Communities reached.
+- Projects implemented.
+- Young people empowered.
+- Development partners.
+- Years of operation.
+
+Display only approved and verified statistics.
+
+Hide unavailable indicators rather than generating random numbers.
+
+Support reporting periods and data sources.
+
+### Section 04 — Who We Are
+
+**Heading:**
+
+Creating Opportunities. Inspiring Change.
+
+Introduce GYNED's organizational identity, African roots, development approach and international aspirations.
+
+Include an editorial image, concise organizational introduction and a call to action linking to the About page.
+
+Use approved organizational information.
+
+### Section 05 — What We Do
+
+**Heading:**
+
+Driving Inclusive and Sustainable Development
+
+Present GYNED's thematic programme areas through visually engaging editorial components.
+
+Support:
+
+- Programme images.
+- Programme titles.
+- Short descriptions.
+- Icons where appropriate.
+- Country classifications.
+- Programme detail links.
+
+Avoid creating unnecessary or repetitive card layouts.
+
+### Section 06 — Where We Work
+
+**Heading:**
+
+Rooted in Africa. Connected to the World.
+
+Create a professional interactive Africa map and country directory.
+
+Use geographically accurate map data, appropriate geographical boundaries and consistent country identifiers.
+
+Only highlight countries with confirmed and approved GYNED operations.
+
+Allow visitors to select a country and navigate to its dedicated country landing page.
+
+Provide an accessible country list as an alternative to map interaction.
+
+Do not invent country offices.
+
+Do not represent planned expansion as established operations.
+
+### Section 07 — Featured Projects
+
+**Heading:**
+
+Turning Commitment into Action
+
+Create a reusable featured projects section supporting:
+
+- Project image.
+- Project title.
+- Country.
+- Programme area.
+- Project status.
+- Project duration.
+- Short description.
+- Project detail link.
+
+Include a View All Projects button.
+
+### Section 08 — Our Development Approach
+
+**Heading:**
+
+Local Leadership. Sustainable Solutions.
+
+Present GYNED's approved approach to sustainable development.
+
+Potential areas include:
+
+- Community participation.
+- Youth leadership.
+- Capacity development.
+- Inclusion.
+- Innovation.
+- Collaboration.
+- Evidence-based development.
+- Sustainability.
+
+Treat these as provisional until verified against organizational documents.
+
+### Section 09 — Sustainable Development Goals
+
+**Heading:**
+
+Contributing to a Shared Global Future
+
+Create a configurable Sustainable Development Goals section.
+
+Allow programmes and projects to be associated with relevant SDGs.
+
+Display only approved SDG associations.
+
+Do not claim formal United Nations affiliation or endorsement.
+
+### Section 10 — Stories of Change
+
+**Heading:**
+
+Real People. Meaningful Impact.
+
+Create an editorial section for:
+
+- Beneficiary success stories.
+- Community transformation stories.
+- Interviews.
+- Project outcomes.
+- Videos.
+- Photo stories.
+
+Protect beneficiary privacy and require appropriate publication consent.
+
+### Section 11 — Our Partners
+
+**Heading:**
+
+Stronger Through Partnership
+
+Create an institutional partner section supporting:
+
+- Development partners.
+- Donors.
+- Government institutions.
+- Civil society organizations.
+- Academic institutions.
+- Private-sector partners.
+
+Only display approved partner names and logos.
+
+### Section 12 — Transparency and Accountability
+
+**Heading:**
+
+Building Trust Through Transparency
+
+Provide access to:
+
+- Annual reports.
+- Governance information.
+- Organizational policies.
+- Financial reports.
+- Safeguarding policies.
+- Accountability mechanisms.
+
+### Section 13 — Latest News and Insights
+
+**Heading:**
+
+News, Perspectives and Progress
+
+Develop a professional editorial news section supporting:
+
+- Featured articles.
+- Featured images.
+- Publication dates.
+- Categories.
+- Country classifications.
+- News summaries.
+- Article detail links.
+
+### Section 14 — Opportunities
+
+**Heading:**
+
+Discover Opportunities to Make a Difference
+
+Support:
+
+- Careers.
+- Internships.
+- Volunteering.
+- Training opportunities.
+- Calls for applications.
+- Procurement opportunities.
+
+Hide the section when no approved opportunities are available.
+
+### Section 15 — Get Involved
+
+**Heading:**
+
+Together, We Can Create Lasting Change.
+
+Create an engaging institutional call-to-action section with links to:
+
+- Become a Partner.
+- Volunteer.
+- Become a Member.
+- Support Our Work.
+
+### Section 16 — Newsletter
+
+**Heading:**
+
+Stay Connected. Stay Inspired.
+
+Create an accessible newsletter subscription interface.
+
+Prepare the component for future email marketing integration.
+
+Display an appropriate privacy notice.
+
+Do not display successful subscription messages unless submissions have been successfully persisted or accepted by a configured email provider.
+
+### Section 17 — Global Footer
+
+Create a comprehensive international institutional footer.
+
+Include:
+
+- Official organizational logo.
+- Organizational description.
+- Quick links.
+- Programme links.
+- Country links.
+- Resource links.
+- Engagement links.
+- Contact details.
+- Social media links.
+- Privacy Policy.
+- Terms of Use.
+- Safeguarding.
+- Accessibility Statement.
+- Copyright notice.
+
+Use GYNED Navy or Deep Blue for selected footer backgrounds.
+
+Ensure the official logo remains clearly visible.
+
+All footer contact information must be verified or administratively configurable.
+
+---
+
+## 11. Core Public Website Pages
+
+Implement professional, responsive and reusable page templates for the following.
+
+### Institutional Pages
+
+- Home.
+- About GYNED.
+- Our History.
+- Mission, Vision and Values.
+- Founder’s Message.
+- Governance and Leadership.
+- Our Team.
+- Strategic Plan.
+- Our Partners.
+
+### Programme and Project Pages
+
+- Programme Directory.
+- Individual Programme Details.
+- Project Directory.
+- Individual Project Details.
+- Thematic Focus Areas.
+- Our Development Approach.
+- Sustainable Development Goals.
+
+### International and Country Pages
+
+- Where We Work.
+- Africa Overview.
+- Country Directory.
+- Individual Country Landing Page.
+- Country Projects.
+- Country News.
+- Country Team.
+- Country Contact.
+
+### Impact Pages
+
+- Impact Overview.
+- Results and Achievements.
+- Stories of Change.
+- Individual Story Details.
+- Annual Reports.
+- Monitoring and Evaluation.
+
+### News and Resource Pages
+
+- Newsroom.
+- Individual News Articles.
+- Articles and Insights.
+- Events Directory.
+- Individual Event Details.
+- Research and Publications.
+- Resource Library.
+- Media Gallery.
+- Press Releases.
+
+### Engagement Pages
+
+- Become a Partner.
+- Volunteer.
+- Become a Member.
+- Careers and Internships.
+- Opportunities.
+- Individual Opportunity Details.
+- Tenders and Procurement.
+- Donate.
+- Contact.
+
+### Policy and Accountability Pages
+
+- Transparency and Accountability.
+- Privacy Policy.
+- Terms of Use.
+- Safeguarding.
+- Child Protection.
+- Code of Conduct.
+- Accessibility Statement.
+- Report a Concern.
+
+### System Pages
+
+- Global Search Results.
+- Login.
+- Password Reset.
+- Unauthorized Access.
+- Page Not Found.
+- Loading States.
+- Empty States.
+- Error States.
+
+Ensure every implemented navigation item resolves to an appropriate page.
+
+Pages awaiting content should have professional empty states or be excluded from public navigation until ready.
+
+Do not publish fabricated organizational or legal policies.
+
+---
+
+## 12. Programme Management Architecture
+
+Prepare a database-driven programme management system.
+
+Support the following provisional programme areas, subject to organizational verification:
+
+1. Youth Entrepreneurship and Economic Empowerment.
+2. Advocacy, Campaigns and Community Engagement.
+3. Education and Capacity Development.
+4. Skills Development and Technical and Vocational Education and Training.
+5. Sexual and Reproductive Health and Rights.
+6. Digital Transformation and Youth Innovation.
+7. Youth Leadership and Civic Participation.
+
+Preserve GYNED's existing approved programme classifications where they differ.
+
+Prepare the architecture to support additional approved thematic areas in the future.
+
+Support cross-cutting priorities including:
+
+- Gender equality.
+- Disability inclusion.
+- Human rights.
+- Youth participation.
+- Safeguarding.
+- Sustainable development.
+
+Each programme should support:
+
+- Programme name.
+- Slug.
+- Short description.
+- Detailed overview.
+- Objectives.
+- Target groups.
+- Featured image.
+- Gallery.
+- Associated projects.
+- Countries of operation.
+- Associated SDGs.
+- Impact indicators.
+- Related publications.
+- Publication status.
+- SEO metadata.
+
+Programme categories must be editable through the content management system rather than permanently hardcoded into the application.
+
+---
+
+## 13. Project Management Foundation
+
+Create a reusable project data model supporting:
+
+- Project name.
+- Project reference.
+- Slug.
+- Programme classification.
+- Country.
+- Geographical coverage.
+- Project overview.
+- Project objectives.
+- Target beneficiaries.
+- Start date.
+- End date.
+- Project status.
+- Implementing partners.
+- Approved funding information.
+- Featured image.
+- Project gallery.
+- Project updates.
+- Project documents.
+- SDG associations.
+- Impact indicators.
+- Success stories.
+- Publication status.
+- SEO metadata.
+
+Project statuses should support:
+
+- Planned.
+- Active.
+- Completed.
+- Suspended.
+- Archived.
+
+Public project pages should display only approved information.
+
+Prepare the architecture for advanced project monitoring and evaluation in later development phases.
+
+---
+
+## 14. International Multi-Country Architecture
+
+This is a core architectural requirement.
+
+Develop one international platform supporting multiple countries.
+
+Do not create separate applications or databases for each country unless a future requirement specifically justifies it.
+
+Use centralized content models with country-scoped records and permissions.
+
+### Recommended URL Structure
+
+- /countries
+- /countries/sierra-leone
+- /countries/:countrySlug
+- /countries/:countrySlug/programmes
+- /countries/:countrySlug/projects
+- /countries/:countrySlug/news
+- /countries/:countrySlug/events
+- /countries/:countrySlug/team
+- /countries/:countrySlug/opportunities
+- /countries/:countrySlug/contact
+
+### Country Data Model
+
+Every country record should support:
+
+- Country name.
+- ISO country code.
+- URL slug.
+- Country flag.
+- Region.
+- Operational status.
+- Country overview.
+- Country director.
+- Country team.
+- Programmes.
+- Projects.
+- Impact indicators.
+- Local partners.
+- Office address.
+- Telephone.
+- Email.
+- Social media links.
+- Featured image.
+- Gallery.
+- Supported languages.
+- Publication status.
+- SEO metadata.
+
+### Country Operation Status
+
+Support:
+
+- Active Operations.
+- Partner-Led Operations.
+- Under Establishment.
+- Planned Expansion.
+- Inactive.
+
+Only approved records should appear publicly.
+
+The global website should aggregate approved content from relevant country operations.
+
+Initialize Sierra Leone using verified organizational information.
+
+Do not create fictional offices or country directors for other African countries.
+
+Allow additional countries to be created through the administration dashboard.
+
+### Country Branding
+
+All country offices must inherit GYNED's official global logo, typography and primary brand colour.
+
+Do not create separate country logos or inconsistent brand identities.
+
+Country offices may configure their local information and approved content.
+
+---
+
+## 15. Multilingual Architecture
+
+Build the platform with internationalization support from the beginning.
+
+### Initial Language
+
+English.
+
+### Future Languages
+
+- French.
+- Portuguese.
+- Arabic.
+- Other languages as required.
+
+Create centralized translation dictionaries for interface elements.
+
+Prepare content models supporting translated:
+
+- Titles.
+- Descriptions.
+- Page content.
+- Navigation labels.
+- SEO metadata.
+- Slugs where appropriate.
+
+Implement language fallback handling.
+
+Prepare the architecture for right-to-left languages.
+
+Only display a language as available when its required interface translations and approved content are ready.
+
+Do not claim full multilingual functionality if translations have not been implemented.
+
+Do not implement automated AI translation services during Phase 1.
+
+---
+
+## 16. Administration Dashboard
+
+Create a separate, secure GYNED administration dashboard.
+
+Use a professional management interface with:
+
+- Official GYNED branding.
+- Collapsible desktop sidebar.
+- Responsive mobile navigation drawer.
+- Clear page headings.
+- Breadcrumb navigation.
+- Search and filters.
+- Accessible forms.
+- Consistent tables.
+- Pagination.
+- Meaningful empty states.
+- Loading indicators.
+- Error handling.
+- User profile menu.
+
+### Administrative Modules
+
+**Overview**
+
+- Global administrative dashboard.
+- Country overview.
+- Content summary.
+- Publication status.
+- Recent activity.
+- Quick actions.
+
+**Website Management**
+
+- Homepage Management.
+- Pages.
+- Navigation.
+- Header.
+- Footer.
+- Website Settings.
+- Announcements.
+
+**Country Management**
+
+- Countries.
+- Regions.
+- Country Offices.
+- Country Teams.
+- Country Settings.
+
+**Programmes and Projects**
+
+- Programme Management.
+- Project Management.
+- Project Updates.
+- Thematic Areas.
+- SDG Management.
+
+**Impact and Accountability**
+
+- Impact Indicators.
+- Impact Records.
+- Success Stories.
+- Annual Reports.
+- Organizational Policies.
+
+**Newsroom and Resources**
+
+- News.
+- Articles.
+- Events.
+- Publications.
+- Resource Library.
+- Media Gallery.
+- Press Releases.
+
+**Organization**
+
+- Leadership.
+- Team Members.
+- Partners.
+- Donors.
+- Governance Information.
+
+**Engagement**
+
+- Contact Enquiries.
+- Partnership Enquiries.
+- Volunteers.
+- Membership.
+- Careers.
+- Opportunities.
+- Applications.
+- Procurement.
+- Donations.
+- Newsletter.
+
+**Media Management**
+
+- Images.
+- Documents.
+- Videos.
+- Media Categories.
+
+**System Administration**
+
+- Users.
+- Roles and Permissions.
+- Translation Management.
+- SEO Management.
+- Audit Logs.
+- Integrations.
+- Settings.
+
+### Phase 1 Administrative Priorities
+
+When Firebase is configured, prioritize functional management for:
+
+- Website pages.
+- Country records.
+- Programmes.
+- News articles.
+- Website branding and settings.
+
+Prepare the remaining modules through modular architecture and clearly identified development-status states.
+
+Do not represent scaffolded or incomplete modules as fully functional.
+
+Working management modules should support appropriate:
+
+- Create.
+- Read.
+- Update.
+- Archive.
+- Search.
+- Filtering.
+- Pagination.
+- Draft management.
+- Publication management.
+
+Use confirmation dialogs for destructive operations.
+
+Prefer archival over irreversible deletion where appropriate.
+
+---
+
+## 17. Authentication and Role-Based Access Control
+
+Prepare a secure authentication and authorization architecture.
+
+### Proposed Roles
+
+- Super Administrator.
+- Global Administrator.
+- Regional Administrator.
+- Country Administrator.
+- Programme Manager.
+- Content Editor.
+- Content Reviewer.
+- Monitoring and Evaluation Officer.
+- Finance Officer.
+- Communications Officer.
+- Read-Only Viewer.
+
+### Phase 1 Functional Roles
+
+When Firebase Authentication is configured, prioritize:
+
+- Super Administrator.
+- Global Administrator.
+- Country Administrator.
+- Content Editor.
+
+Prepare permission definitions for the remaining roles.
+
+### Authorization Requirements
+
+Super administrators should manage the global platform.
+
+Global administrators should manage authorized international organizational content.
+
+Regional administrators should manage their assigned regions and countries.
+
+Country administrators should access only their authorized country records.
+
+Content editors should create and edit authorized draft content.
+
+Enforce authorization at the backend and database security-rule levels.
+
+Never rely solely on frontend route protection or hidden buttons.
+
+Do not allow public users to assign themselves administrative roles.
+
+Do not create hardcoded production administrator credentials.
+
+Do not implement authentication bypasses.
+
+Document a secure initial administrator provisioning process.
+
+Prepare multi-factor authentication for privileged accounts, subject to the selected Firebase authentication configuration.
+
+---
+
+## 18. Database Foundation
+
+Create structured TypeScript data models and Firestore-ready collection definitions.
+
+Recommended collections include:
+
+- users
+- roles
+- permissions
+- countryAccess
+- countries
+- regions
+- pages
+- navigation
+- programmes
+- projects
+- projectUpdates
+- thematicAreas
+- sustainableDevelopmentGoals
+- impactIndicators
+- impactRecords
+- news
+- articles
+- events
+- successStories
+- publications
+- resources
+- media
+- partners
+- donors
+- teamMembers
+- governance
+- opportunities
+- applications
+- volunteers
+- memberships
+- enquiries
+- donations
+- newsletterSubscribers
+- translations
+- policies
+- notifications
+- auditLogs
+- settings
+
+Implement only the data persistence required for the functional Phase 1 scope.
+
+Document future collection models without unnecessarily populating production collections.
+
+### Common Record Requirements
+
+Where relevant, support:
+
+- Unique ID.
+- Title.
+- Slug.
+- Description.
+- Country ID.
+- Region ID.
+- Language.
+- Created by.
+- Updated by.
+- Created timestamp.
+- Updated timestamp.
+- Publication status.
+- Published timestamp.
+- Approved by.
+- SEO metadata.
+- Featured image.
+- Archive status.
+
+Use server-generated timestamps where appropriate.
+
+Implement data validation.
+
+Define a consistent slug uniqueness strategy.
+
+Use appropriate database indexes.
+
+Avoid unnecessary duplication of sensitive information.
+
+Separate database access from presentation components.
+
+Apply default-deny security rules.
+
+Only approved and published public records should be accessible to unauthenticated visitors.
+
+Protect private administrative, donor, applicant and beneficiary information.
+
+---
+
+## 19. Content Publishing Workflow
+
+Design a professional editorial publishing workflow.
+
+Support the following content statuses:
+
+- Draft.
+- Pending Review.
+- Approved.
+- Published.
+- Archived.
+
+Content editors should prepare draft content.
+
+Authorized reviewers and administrators should approve and publish content.
+
+Public pages should retrieve only approved published records.
+
+Prepare support for:
+
+- Scheduled publication.
+- Content version history.
+- Publication approval.
+- Content ownership.
+- Country-specific content.
+- Translation status.
+- Administrative audit trails.
+
+Implement the essential draft and publishing workflow in Phase 1 where database configuration permits.
+
+Clearly document advanced workflow features that remain planned.
+
+---
+
+## 20. Media Library
+
+Prepare a centralized media management architecture.
+
+Support:
+
+- Images.
+- Documents.
+- PDF files.
+- Video references.
+- Alternative text.
+- Captions.
+- Image credits.
+- Country classifications.
+- Programme classifications.
+- Copyright and licensing information.
+- Publication consent.
+- Upload dates.
+- File metadata.
+
+Implement secure file-type and file-size validation for working upload functionality.
+
+Use optimized image rendering.
+
+Protect unpublished and sensitive media.
+
+Do not expose unrestricted anonymous upload capabilities.
+
+Keep original logo assets separate from user-uploaded media.
+
+---
+
+## 21. Impact and Accountability Centre
+
+Create the foundation for an international impact and accountability centre.
+
+The public impact page should eventually support:
+
+- Global organizational impact.
+- Country-level impact.
+- Programme-level impact.
+- Project-level impact.
+- Annual comparisons.
+- Beneficiary demographics.
+- Sustainable Development Goal associations.
+- Downloadable reports.
+
+Prepare configurable indicators for:
+
+- People reached.
+- Youth empowered.
+- Women and girls supported.
+- Communities reached.
+- Countries of operation.
+- Projects implemented.
+- People trained.
+- Livelihoods supported.
+- Development partnerships.
+
+Every impact indicator should support:
+
+- Indicator definition.
+- Reporting period.
+- Geographical coverage.
+- Programme association.
+- Data source.
+- Responsible officer.
+- Approval status.
+- Publication status.
+
+Avoid double-counting beneficiaries across projects or reporting periods.
+
+Do not generate fictional impact statistics.
+
+If verified information is unavailable, display an appropriate empty state or hide the relevant section.
+
+Advanced monitoring, evaluation and analytics functionality will be implemented in later phases.
+
+---
+
+## 22. Global Search
+
+Create a professional global search experience.
+
+Prepare search functionality for published:
+
+- Pages.
+- Programmes.
+- Projects.
+- Countries.
+- News articles.
+- Events.
+- Publications.
+- Opportunities.
+
+Support relevant filters and categorized search results where appropriate.
+
+Search must not expose:
+
+- Draft content.
+- Private records.
+- Administrative information.
+- Unpublished documents.
+- Sensitive beneficiary information.
+
+Use a simple, efficient Phase 1 search implementation.
+
+Prepare the architecture for an advanced search service in later development phases.
+
+---
+
+## 23. Engagement and Donations
+
+Create professional public-facing engagement pages for:
+
+- Partnership enquiries.
+- Volunteering.
+- Membership.
+- Contact enquiries.
+- Careers.
+- Opportunities.
+- Donations.
+
+Implement forms only where secure data handling and persistence are available.
+
+Prepare form validation, consent notices and appropriate submission states.
+
+Do not collect unnecessary sensitive personal information.
+
+Do not activate real payment collection during Phase 1.
+
+Prepare the donations architecture for future integration with:
+
+- International card payments.
+- Mobile money.
+- Bank transfer.
+- Country-specific payment providers.
+- Multi-currency donations.
+- Donation campaigns.
+- Receipts.
+- Donor reporting.
+
+Do not implement fake payment transactions, simulated receipts or misleading donation success messages.
+
+---
+
+## 24. Accessibility Requirements
+
+Accessibility is a core project requirement.
+
+Target WCAG 2.2 Level AA.
+
+Implement:
+
+- Semantic HTML.
+- Clear heading hierarchy.
+- Keyboard navigation.
+- Accessible navigation menus.
+- Visible focus indicators.
+- Accessible form labels.
+- Screen-reader support.
+- Appropriate alternative text.
+- Accessible dialogs.
+- Accessible error messages.
+- Sufficient colour contrast.
+- Reduced-motion support.
+- Skip-to-content navigation.
+- Touch-friendly controls.
+- Accessible data visualizations.
+- Alternatives to interactive maps.
+
+Ensure the website is usable by people with different accessibility needs.
+
+Do not claim full WCAG compliance without appropriate testing and verification.
+
+---
+
+## 25. Mobile Responsiveness
+
+Design the public website and administrative dashboard using a mobile-first approach.
+
+Test layouts at approximately:
+
+- 360px.
+- 390px.
+- 480px.
+- 768px.
+- 1024px.
+- 1440px.
+- 1920px.
+
+Verify:
+
+- Header and navigation.
+- Logo visibility.
+- Hero typography.
+- Programme layouts.
+- Country maps.
+- Tables.
+- Forms.
+- Administrative sidebar.
+- Administrative dialogs.
+- Footer.
+- Search interface.
+- Authentication pages.
+
+Ensure there is no unintended:
+
+- Horizontal scrolling.
+- Clipped content.
+- Overlapping elements.
+- Inaccessible navigation.
+- Unreadable text.
+- Overflowing tables.
+- Broken forms.
+
+Administrative tables should have suitable responsive handling on smaller screens.
+
+---
+
+## 26. SEO and International Discoverability
+
+Implement an SEO-ready website architecture.
+
+Support:
+
+- Unique page titles.
+- Meta descriptions.
+- Canonical URLs.
+- Open Graph metadata.
+- Social sharing images.
+- XML sitemap.
+- Robots.txt.
+- Semantic URLs.
+- Breadcrumb navigation.
+- Structured data.
+- Country-specific SEO.
+- Multilingual SEO.
+- Search indexing controls.
+
+Implement appropriate structured data for:
+
+- NGO or Organization.
+- WebSite.
+- BreadcrumbList.
+- Article.
+- Event.
+- Person where appropriate and approved.
+
+Do not publish fabricated organizational data in metadata or structured data.
+
+Ensure important public content can be indexed without relying entirely on client-side JavaScript execution.
+
+Implement an appropriate server-rendering or prerendering strategy supported by the selected architecture.
+
+If this cannot be completed during Phase 1, clearly document it as a production-launch requirement.
+
+Keep staging websites, administrative routes and unpublished content out of search engine indexes.
+
+Prepare the application for future integration with Google Analytics and Google Search Console.
+
+Preserve the architecture required for redirecting legacy website URLs during future migration.
+
+---
+
+## 27. Website Performance
+
+Optimize the platform for users across Africa with varying internet speeds and device capabilities.
+
+Implement:
+
+- Optimized image assets.
+- Responsive image sizes.
+- Lazy loading.
+- Route-based code splitting.
+- Efficient component rendering.
+- Efficient database queries.
+- Appropriate caching.
+- Pagination.
+- Loading skeletons.
+- Graceful network error handling.
+- Minimal unnecessary dependencies.
+
+Avoid:
+
+- Unnecessary autoplay videos.
+- Heavy animation libraries.
+- Excessive JavaScript.
+- Large initial downloads.
+- Unoptimized images.
+- Redundant network requests.
+
+Prioritize fast mobile performance and accessibility on lower-cost smartphones.
+
+---
+
+## 28. Security and Privacy
+
+Implement secure software development practices from the beginning.
+
+Requirements include:
+
+- Server-side authorization.
+- Input validation.
+- Input sanitization.
+- Secure environment variables.
+- No exposed private API keys.
+- Default-deny database security rules.
+- Protected administrative routes.
+- Secure handling of authentication.
+- Cross-site scripting protection.
+- Safe rich-text rendering.
+- Secure file uploads.
+- Appropriate security headers.
+- Rate-limiting architecture.
+- Dependency vulnerability monitoring.
+- Secure error handling.
+- Administrative audit logging.
+- Data minimization.
+
+Never commit:
+
+- Private API keys.
+- Service-account credentials.
+- Private keys.
+- Environment files containing secrets.
+- Administrator passwords.
+- Database credentials.
+
+Do not transmit sensitive organizational or beneficiary information to external AI services without explicit authorization and appropriate safeguards.
+
+Prepare appropriate privacy protections for children and vulnerable beneficiaries.
+
+Do not implement production collection of safeguarding complaints or sensitive personal information until the associated security and confidentiality requirements have been reviewed.
+
+---
+
+## 29. Future Artificial Intelligence Integration
+
+Prepare modular integration points for future AI capabilities.
+
+Potential capabilities include:
+
+- GYNED AI Content Assistant.
+- AI-assisted translation.
+- AI-assisted SEO.
+- AI-assisted report summarization.
+- AI-assisted resource discovery.
+- GYNED Knowledge Assistant.
+- AI-assisted programme analysis.
+- AI-assisted impact reporting.
+
+Do not activate public AI functionality during Phase 1.
+
+Do not introduce unnecessary AI API dependencies into the public website.
+
+The core website and administration dashboard must remain functional independently of AI services.
+
+Future AI systems must use verified organizational information and must not fabricate projects, policies, statistics or opportunities.
+
+---
+
+## 30. Future Development Modules
+
+Prepare extension points for:
+
+- Advanced Global Impact Engine.
+- Monitoring and Evaluation.
+- Project Management and Reporting.
+- Donor Management.
+- Partnership Management.
+- Donations and Fundraising.
+- Multi-Currency Payments.
+- Volunteer Management.
+- Membership Management.
+- Recruitment and Applications.
+- Procurement and Tenders.
+- Event Registration.
+- Email Notifications.
+- Newsletter Management.
+- Translation Management.
+- AI Content Assistant.
+- GYNED Knowledge Assistant.
+- Progressive Web Application.
+- Country and Regional Dashboards.
+- Financial Transparency Portal.
+
+These are future capabilities.
+
+Do not attempt to fully implement all advanced modules during Phase 1.
+
+Do not represent future features as completed.
+
+---
+
+## 31. Recommended Source Code Structure
+
+Organize the project using a scalable and maintainable architecture similar to:
+
+- src/
+  - app/
+  - assets/
+  - components/
+    - ui/
+    - layout/
+    - navigation/
+    - branding/
+    - common/
+    - forms/
+  - features/
+    - countries/
+    - programmes/
+    - projects/
+    - impact/
+    - newsroom/
+    - resources/
+    - engagement/
+    - administration/
+  - pages/
+  - layouts/
+  - hooks/
+  - services/
+  - lib/
+  - types/
+  - schemas/
+  - config/
+  - i18n/
+  - styles/
+- server/
+- public/
+  - assets/
+    - branding/
+    - images/
+- docs/
+- tests/
+
+Adapt this structure to the actual selected application framework.
+
+Maintain clear separation between:
+
+- Presentation components.
+- Business logic.
+- Data access.
+- Authentication.
+- Authorization.
+- Validation.
+- Configuration.
+- Design tokens.
+
+Avoid oversized source files, repeated components, duplicated logic and unnecessary hardcoded content.
+
+---
+
+## 32. Documentation Requirements
+
+Create and maintain the following documentation.
+
+- README.md
+- AGENTS.md
+- CHANGELOG.md
+- docs/PROJECT_BLUEPRINT.md
+- docs/ARCHITECTURE.md
+- docs/DATABASE_SCHEMA.md
+- docs/DESIGN_SYSTEM.md
+- docs/ROLES_AND_PERMISSIONS.md
+- docs/CONTENT_MIGRATION.md
+- docs/SECURITY.md
+- docs/DEVELOPMENT_ROADMAP.md
+- docs/DEPLOYMENT.md
+- docs/PHASE_1_COMPLETION_REPORT.md
+
+### README.md
+
+Document:
+
+- Project overview.
+- Technology stack.
+- Installation instructions.
+- Development commands.
+- Build commands.
+- Required environment variables.
+- Firebase configuration.
+- Testing instructions.
+- Deployment considerations.
+- Known limitations.
+
+### AGENTS.md
+
+Create a comprehensive development instruction file for ChatGPT, Codex and future AI-assisted development environments.
+
+Include the following permanent development principles:
+
+1. Preserve the current working state of the application.
+2. Review existing code before implementing changes.
+3. Avoid unnecessary architectural rewrites.
+4. Maintain backward compatibility where possible.
+5. Never expose credentials.
+6. Never weaken security rules to resolve errors.
+7. Never fabricate organizational information.
+8. Use reusable and maintainable components.
+9. Maintain official GYNED branding.
+10. Maintain desktop and mobile responsiveness.
+11. Run relevant tests before completing changes.
+12. Document database and architectural changes.
+13. Do not remove working functionality without authorization.
+14. Use feature branches for significant future changes.
+15. Keep the main branch stable.
+16. Report incomplete features and known limitations.
+17. Preserve data integrity.
+18. Avoid destructive production database changes.
+19. Maintain accessibility and performance.
+20. Verify changes before reporting them as complete.
+
+---
+
+## 33. GitHub Repository Readiness
+
+Prepare the project for export to a private GitHub repository.
+
+**Proposed Repository Name:**
+
+GYNED-Global
+
+**Primary Branch:**
+
+main
+
+Ensure the following files and configurations are included:
+
+- Complete application source code.
+- package.json.
+- Dependency lockfile.
+- TypeScript configuration.
+- Build configuration.
+- Tailwind configuration where applicable.
+- Firebase configuration.
+- Firestore Security Rules.
+- Firebase Storage Security Rules.
+- Firestore indexes.
+- .gitignore.
+- .env.example.
+- README.md.
+- AGENTS.md.
+- Project documentation.
+- Test files.
+
+The .env.example file must contain environment variable names and safe example values only.
+
+Do not include private credentials.
+
+Ensure the application can be installed, built and maintained outside Google AI Studio.
+
+Document any dependencies on Google Cloud or Firebase services.
+
+If GitHub integration is available, prepare the application for export to the repository selected by the user.
+
+Do not claim that a GitHub push has occurred unless it has actually been verified.
+
+---
+
+## 34. Phase 1 Implementation Priorities
+
+Complete Phase 1 in the following order.
+
+### Step 1 — Project Foundation
+
+- Application architecture.
+- Source code organization.
+- Design tokens.
+- Official logo implementation.
+- Environment configuration.
+- Shared components.
+
+### Step 2 — Public Website
+
+- Global header.
+- Navigation.
+- Homepage.
+- Footer.
+- Core public page templates.
+- Responsive layouts.
+
+### Step 3 — Content Architecture
+
+- Institutional content models.
+- Programme models.
+- Project models.
+- Country models.
+- News models.
+- Publication workflow.
+
+### Step 4 — Backend Foundation
+
+- Firebase connection where authorized.
+- Data access services.
+- Authentication.
+- Database rules.
+- Storage configuration.
+- Role-based access control.
+
+### Step 5 — Administration Dashboard
+
+- Dashboard layout.
+- Administrative navigation.
+- Country management.
+- Page management.
+- Programme management.
+- News management.
+- Branding and website settings.
+
+### Step 6 — International Architecture
+
+- Country directory.
+- Country page templates.
+- Country content classification.
+- Country-scoped permissions.
+- Internationalization foundation.
+
+### Step 7 — Quality Assurance
+
+- Build verification.
+- Route testing.
+- Responsive design testing.
+- Accessibility checks.
+- Security review.
+- Authentication testing.
+- Database authorization testing.
+- Error handling.
+
+### Step 8 — Documentation and GitHub Readiness
+
+- Complete project documentation.
+- Development instructions.
+- Deployment instructions.
+- Known limitations.
+- Phase 1 completion report.
+- GitHub export preparation.
+
+---
+
+## 35. Phase 1 Testing and Acceptance Criteria
+
+Before declaring Phase 1 complete:
+
+- Run the application successfully.
+- Verify official logo implementation.
+- Verify #0467B0 as the primary brand colour.
+- Verify the homepage.
+- Verify public navigation.
+- Verify implemented public routes.
+- Verify mobile and tablet layouts.
+- Verify desktop layouts.
+- Verify the administration dashboard.
+- Test authentication when configured.
+- Test authorization when configured.
+- Verify country-level permission isolation.
+- Test working content management operations.
+- Verify that draft content is not publicly accessible.
+- Test loading states.
+- Test empty states.
+- Test error states.
+- Run TypeScript type checking.
+- Run linting.
+- Run available automated tests.
+- Run a production build.
+- Review dependency vulnerabilities.
+- Verify that private credentials are not exposed.
+- Verify GitHub export readiness.
+
+Include tests for unauthorized cross-country access and unauthorized publication where database functionality is implemented.
+
+Fix errors within the Phase 1 scope without unnecessarily rewriting stable components.
+
+Clearly identify tests that could not be performed.
+
+Do not fabricate testing results.
+
+---
+
+## 36. Phase 1 Completion Report
+
+After implementation, generate a comprehensive completion report containing:
+
+1. Executive summary.
+2. Project architecture.
+3. Implemented technology stack.
+4. Official branding implementation.
+5. Design system.
+6. Homepage sections.
+7. Implemented public pages.
+8. Administrative dashboard.
+9. Functional administrative modules.
+10. Database architecture.
+11. Firebase connection status.
+12. Authentication status.
+13. Role-based access control.
+14. International country architecture.
+15. Multilingual readiness.
+16. Security implementation.
+17. Responsive design testing.
+18. Accessibility testing.
+19. SEO implementation.
+20. Performance considerations.
+21. Build and testing results.
+22. GitHub readiness.
+23. Configuration requirements.
+24. Known limitations.
+25. Remaining development requirements.
+26. Recommended next development phase.
+
+Distinguish between:
+
+- Fully implemented and verified.
+- Implemented but not fully tested.
+- Scaffolded.
+- Planned.
+- Blocked by configuration.
+- Blocked by missing organizational information.
+
+Do not declare the entire platform production-ready when significant functionality remains incomplete.
+
+---
+
+## 37. Future Development Roadmap
+
+Document the following proposed development phases:
+
+**Phase 1 — Initial Application Foundation**
+
+Google AI Studio implementation.
+
+**Phase 2 — Code, Architecture and Security Audit**
+
+Review the exported GitHub repository using ChatGPT and Codex.
+
+**Phase 3 — Public Website and Design Refinement**
+
+Complete detailed page designs, content strategy and visual improvements.
+
+**Phase 4 — Advanced Backend and Content Management**
+
+Complete secure administrative functionality.
+
+**Phase 5 — International Country Management**
+
+Complete regional and country-level operations.
+
+**Phase 6 — Programme and Project Management**
+
+Complete programme, project and monitoring functionality.
+
+**Phase 7 — Impact and Accountability Engine**
+
+Develop measurable impact reporting and transparency features.
+
+**Phase 8 — Engagement and Opportunities**
+
+Complete volunteering, membership, recruitment, applications and procurement.
+
+**Phase 9 — Donations and Fundraising**
+
+Implement approved payment integrations and donor management.
+
+**Phase 10 — Multilingual and Artificial Intelligence Integration**
+
+Implement approved translations and selected AI capabilities.
+
+**Phase 11 — Content Migration and SEO**
+
+Migrate verified organizational information and preserve legacy search visibility.
+
+**Phase 12 — Security, Testing and Production Launch**
+
+Complete production-readiness reviews, security testing and deployment.
+
+---
+
+## 38. Final Development Instructions
+
+Begin implementing Phase 1 immediately.
+
+Prioritize an outstanding international NGO website, official GYNED branding, responsive design, a strong reusable design system and a maintainable technical foundation.
+
+Use the three supplied official logos.
+
+Use #0467B0 as the mandatory primary brand colour.
+
+Maintain the proposed complementary blue, navy, green and neutral palette.
+
+Do not stop after generating a development plan.
+
+Do not overengineer the application.
+
+Do not introduce unnecessary dependencies.
+
+Do not create fictional organizational content.
+
+Do not expose private credentials.
+
+Do not activate unverified production payment services.
+
+Do not modify the existing live GYNED website.
+
+Do not modify existing production hosting, DNS records, organizational email services or databases.
+
+Develop the new application independently in a staging environment.
+
+Ensure the generated application is suitable for export to GitHub and continued professional development using ChatGPT and Codex.
+
+The primary objective is to establish a stable, professional, secure, international, multi-country and multilingual-ready digital platform that can be safely expanded through subsequent development phases.
+
+Proceed with the implementation of GYNED Global — Phase 1.

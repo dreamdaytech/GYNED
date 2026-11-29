@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --gyned-blue: #0467B0;
+  --gyned-navy: #2D3275;
+  --growth-green: #78BE43;
+  --deep-blue: #034D85;
+  --light-blue: #EAF4FC;
+  --cloud-white: #F6F8FB;
+  --deep-charcoal: #152339;
+  --slate-grey: #526174;
+  --soft-grey: #DDE5ED;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--deep-charcoal);
+  background-color: var(--cloud-white);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Manrope', sans-serif;
+}
+
+.bg-gyned-blue { background-color: #0467B0; }
+.text-gyned-blue { color: #0467B0; }
+.border-gyned-blue { border-color: #0467B0; }
+
+.bg-gyned-navy { background-color: #2D3275; }
+.text-gyned-navy { color: #2D3275; }
+.border-gyned-navy { border-color: #2D3275; }
+
+.bg-growth-green { background-color: #78BE43; }
+.text-growth-green { color: #78BE43; }
+
+.bg-light-blue { background-color: #EAF4FC; }
+.bg-cloud-white { background-color: #F6F8FB; }
+
+html {
+  scroll-behavior: smooth;
+}

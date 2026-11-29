@@ -1,0 +1,6 @@
+{
+  "name": "GYNED Global - International Website & Digital Management Platform",
+  "description": "International website and digital management platform for the Global Youth Network for Empowerment and Development (GYNED). Empowering People. Transforming Communities. Shaping the Future.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
