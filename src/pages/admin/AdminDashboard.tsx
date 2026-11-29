@@ -28,7 +28,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onExitAdmin }) =
     <div className="min-h-screen bg-cloud-white flex flex-col font-['Inter']">
       
       {/* Admin Top Utility Bar */}
-      <div className="bg-deep-charcoal text-white px-6 py-3 flex flex-wrap gap-3 justify-between items-center shadow-md">
+      <div className="bg-deep-charcoal text-white px-4 sm:px-6 py-3 flex flex-wrap gap-3 justify-between items-center shadow-sm">
         <div className="flex items-center gap-3">
           <Logo variant="compact" className="shrink-0 rounded-lg bg-white p-1" />
           <div>
@@ -44,7 +44,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onExitAdmin }) =
             <select
               value={currentRole}
               onChange={(e) => { setCurrentRole(e.target.value as AdminRole); showNotification(`Role switched to ${e.target.value}`); }}
-              className="bg-slate-900 text-white font-bold outline-none rounded px-1 py-0.5 text-xs"
+              aria-label="Preview role" className="max-w-full bg-slate-900 text-white font-semibold rounded px-1 py-1 text-xs"
             >
               <option value="Super Administrator">Super Administrator</option>
               <option value="Global Administrator">Global Administrator</option>
@@ -205,7 +205,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onExitAdmin }) =
                   <p className="text-slate-500 text-sm">Manage operational country offices and regional teams.</p>
                 </div>
                 <button
-                  onClick={() => showNotification('New country creation modal opened')}
+                  onClick={() => showNotification('country creation is not connected in this preview')}
                   className="bg-gyned-blue hover:bg-deep-blue text-white px-4 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 shadow"
                 >
                   <Plus className="w-4 h-4" />
@@ -239,7 +239,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onExitAdmin }) =
                         </td>
                         <td className="p-4 font-bold text-slate-800">{c.activeProjectsCount}</td>
                         <td className="p-4 text-right">
-                          <button onClick={() => showNotification(`Editing country: ${c.name}`)} className="p-2 text-slate-500 hover:text-gyned-blue">
+                          <button onClick={() => showNotification(`Editing country: ${c.name} — editor not connected`)} className="p-2 text-slate-500 hover:text-gyned-blue">
                             <Edit className="w-4 h-4" />
                           </button>
                         </td>
@@ -259,7 +259,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onExitAdmin }) =
                   <p className="text-slate-500 text-sm">Manage thematic focus areas and strategic objectives.</p>
                 </div>
                 <button
-                  onClick={() => showNotification('New programme creation modal opened')}
+                  onClick={() => showNotification('programme creation is not connected in this preview')}
                   className="bg-gyned-blue hover:bg-deep-blue text-white px-4 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 shadow"
                 >
                   <Plus className="w-4 h-4" />
@@ -290,7 +290,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onExitAdmin }) =
                           </span>
                         </td>
                         <td className="p-4 text-right">
-                          <button onClick={() => showNotification(`Editing programme: ${p.title}`)} className="p-2 text-slate-500 hover:text-gyned-blue">
+                          <button onClick={() => showNotification(`Editing programme: ${p.title} — editor not connected`)} className="p-2 text-slate-500 hover:text-gyned-blue">
                             <Edit className="w-4 h-4" />
                           </button>
                         </td>
@@ -310,7 +310,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onExitAdmin }) =
                   <p className="text-slate-500 text-sm">Manage active development projects and implementation status.</p>
                 </div>
                 <button
-                  onClick={() => showNotification('New project creation modal opened')}
+                  onClick={() => showNotification('project creation is not connected in this preview')}
                   className="bg-gyned-blue hover:bg-deep-blue text-white px-4 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 shadow"
                 >
                   <Plus className="w-4 h-4" />
@@ -341,7 +341,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onExitAdmin }) =
                           </span>
                         </td>
                         <td className="p-4 text-right">
-                          <button onClick={() => showNotification(`Editing project: ${pr.title}`)} className="p-2 text-slate-500 hover:text-gyned-blue">
+                          <button onClick={() => showNotification(`Editing project: ${pr.title} — editor not connected`)} className="p-2 text-slate-500 hover:text-gyned-blue">
                             <Edit className="w-4 h-4" />
                           </button>
                         </td>
@@ -361,7 +361,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onExitAdmin }) =
                   <p className="text-slate-500 text-sm">Publish institutional press releases and articles.</p>
                 </div>
                 <button
-                  onClick={() => showNotification('New article creation modal opened')}
+                  onClick={() => showNotification('article creation is not connected in this preview')}
                   className="bg-gyned-blue hover:bg-deep-blue text-white px-4 py-2.5 rounded-xl text-xs font-bold flex items-center gap-2 shadow"
                 >
                   <Plus className="w-4 h-4" />
@@ -388,7 +388,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onExitAdmin }) =
                         <td className="p-4 text-xs font-medium text-gyned-blue">{n.category}</td>
                         <td className="p-4 text-xs text-slate-600">{n.author}</td>
                         <td className="p-4 text-right">
-                          <button onClick={() => showNotification(`Editing article: ${n.title}`)} className="p-2 text-slate-500 hover:text-gyned-blue">
+                          <button onClick={() => showNotification(`Editing article: ${n.title} — editor not connected`)} className="p-2 text-slate-500 hover:text-gyned-blue">
                             <Edit className="w-4 h-4" />
                           </button>
                         </td>
@@ -421,7 +421,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ onExitAdmin }) =
                   <label className="text-xs font-bold text-slate-700 uppercase">Firebase Cloud Storage & Firestore</label>
                   <p className="text-xs text-slate-600">Firebase is not connected. Database rules, storage and secure authentication will be configured in a later development phase.</p>
                   <div className="bg-light-blue text-deep-blue p-4 rounded-xl border border-soft-grey text-xs font-bold flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-gyned-blue" />
+                    <Lock className="w-4 h-4 text-gyned-blue" />
                     <span>Firebase integration pending</span>
                   </div>
                 </div>
