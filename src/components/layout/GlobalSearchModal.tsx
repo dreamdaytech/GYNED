@@ -16,7 +16,7 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ isOpen, on
   const q = query.toLowerCase();
 
   const matchingProgrammes = INITIAL_PROGRAMMES.filter(p => p.title.toLowerCase().includes(q) || p.shortDescription.toLowerCase().includes(q));
-  const matchingProjects = INITIAL_PROJECTS.filter(pr => pr.title.toLowerCase().includes(pr.title.toLowerCase()) || pr.overview.toLowerCase().includes(q));
+  const matchingProjects = INITIAL_PROJECTS.filter(pr => pr.title.toLowerCase().includes(q) || pr.overview.toLowerCase().includes(q));
   const matchingNews = INITIAL_NEWS.filter(n => n.title.toLowerCase().includes(q) || n.summary.toLowerCase().includes(q));
   const matchingCountries = INITIAL_COUNTRIES.filter(c => c.name.toLowerCase().includes(q) || c.overview.toLowerCase().includes(q));
 
