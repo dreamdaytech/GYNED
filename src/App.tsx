@@ -111,23 +111,23 @@ export default function App() {
 
         {/* Fallback for other pages */}
         {['history', 'founder', 'thematic-areas', 'approach', 'sdgs', 'impact-overview', 'achievements', 'stories-of-change', 'annual-reports', 'monitoring', 'events', 'publications', 'resources', 'media-gallery', 'membership', 'careers', 'opportunities', 'tenders', 'report-concern'].includes(activePage) && (
-          <div className="bg-cloud-white min-h-[60vh] py-24 px-4 text-center">
-            <div className="max-w-xl mx-auto bg-white p-12 rounded-2xl border border-slate-200 shadow-sm">
-              <span className="text-xs font-bold text-gyned-blue uppercase tracking-widest">GYNED Global Portal</span>
-              <h2 className="text-2xl font-extrabold text-gyned-navy font-['Manrope'] mt-2 capitalize">{activePage.replace(/-/g, ' ')}</h2>
+          <div className="bg-cloud-white min-h-[60vh] py-14 sm:py-20 lg:py-24 px-4 text-center">
+            <div className="max-w-xl mx-auto bg-white p-6 sm:p-10 rounded-xl border border-soft-grey shadow-sm">
+              <span className="text-[11px] font-bold text-gyned-blue uppercase tracking-[0.15em]">GYNED Global Portal</span>
+              <h2 className="font-heading text-[clamp(1.5rem,2.8vw,2.125rem)] font-extrabold leading-[1.15] tracking-[-0.03em] text-gyned-navy mt-2 capitalize">{activePage.replace(/-/g, ' ')}</h2>
               <p className="text-slate-600 text-sm mt-3 leading-relaxed">
                 This section is being prepared. Approved organizational content will be added before launch.
               </p>
-              <div className="mt-8 flex justify-center gap-4">
+              <div className="mt-8 flex flex-wrap justify-center gap-3">
                 <button
                   onClick={() => handleNavigate('home')}
-                  className="bg-gyned-blue text-white font-bold px-6 py-2.5 rounded-xl text-xs shadow hover:bg-blue-600 transition-colors"
+                  className="bg-gyned-blue text-white font-bold px-5 py-3 rounded-lg text-sm shadow-sm hover:bg-deep-blue transition-colors"
                 >
                   Return to Homepage
                 </button>
                 <button
                   onClick={() => handleNavigate('programmes')}
-                  className="bg-slate-100 text-slate-700 font-bold px-6 py-2.5 rounded-xl text-xs hover:bg-slate-200 transition-colors"
+                  className="bg-slate-100 text-slate-700 font-bold px-5 py-3 rounded-lg text-sm hover:bg-slate-200 transition-colors"
                 >
                   Explore Programmes
                 </button>
