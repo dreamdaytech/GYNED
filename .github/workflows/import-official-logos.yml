@@ -1,12 +1,13 @@
 name: Import verified official logo assets
 on:
-  push:
-    branches: [feature/official-logo-import]
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize]
 permissions:
   contents: write
 jobs:
   import:
-    if: github.actor != 'github-actions[bot]'
+    if: github.head_ref == 'feature/official-logo-import' && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
