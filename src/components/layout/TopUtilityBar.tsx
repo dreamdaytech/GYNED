@@ -30,17 +30,17 @@ export const TopUtilityBar: React.FC<TopUtilityBarProps> = ({ countries, selecte
       <div className="gyned-container flex min-h-10 flex-wrap items-center justify-between gap-x-4">
         <p className="hidden items-center gap-2 text-[11px] font-medium tracking-wide md:flex"><span className="size-1.5 rounded-full bg-growth-green" aria-hidden="true" /> Local action. Global impact.</p>
         <div className="ml-auto flex min-w-0 flex-wrap items-center justify-end gap-x-1 sm:gap-x-3">
-          <div className="relative">
+          <div className="sm:relative">
             <button ref={countryTrigger} type="button" onClick={() => setOpen(v => v === 'country' ? null : 'country')} aria-expanded={open === 'country'} aria-controls="gyned-country-options" className={trigger}><Globe aria-hidden="true" className="size-3.5 shrink-0 text-blue-200" /><span className="max-w-[130px] truncate sm:max-w-none">{selectedCountry ? selectedCountry.flag + ' ' + selectedCountry.name : 'Global website'}</span><ChevronDown aria-hidden="true" className="size-3 shrink-0" /></button>
-            {open === 'country' && <div id="gyned-country-options" className="absolute left-0 top-full z-50 mt-1 w-56 max-w-[calc(100vw-2rem)] rounded-lg border border-soft-grey bg-white p-2 text-deep-charcoal shadow-xl">
+            {open === 'country' && <div id="gyned-country-options" className="absolute inset-x-4 top-full z-50 mt-1 sm:left-auto sm:right-0 sm:w-56 rounded-lg border border-soft-grey bg-white p-2 text-deep-charcoal shadow-xl">
               <button type="button" onClick={() => { onSelectCountry(null); setOpen(null); }} className={option}><span>Global portal</span>{!selectedCountry && <Check aria-hidden="true" className="size-4 text-gyned-blue" />}</button>
               {countries.map(c => <button key={c.id} type="button" onClick={() => { onSelectCountry(c); setOpen(null); }} className={option}><span>{c.flag} {c.name}</span>{selectedCountry?.id === c.id && <Check aria-hidden="true" className="size-4 text-gyned-blue" />}</button>)}
               {!countries.length && <p className="px-3 py-2 text-xs leading-relaxed text-slate-grey">Country pages will be listed when approved.</p>}
             </div>}
           </div>
-          <div className="relative border-l border-white/20 pl-1 sm:pl-2">
+          <div className="border-l border-white/20 pl-1 sm:relative sm:pl-2">
             <button ref={languageTrigger} type="button" onClick={() => setOpen(v => v === 'language' ? null : 'language')} aria-expanded={open === 'language'} aria-controls="gyned-language-options" className={trigger}><Languages aria-hidden="true" className="size-3.5 text-blue-200" /><span>{currentLanguage === 'fr' ? 'Français' : currentLanguage === 'pt' ? 'Português' : 'English'}</span><ChevronDown aria-hidden="true" className="size-3" /></button>
-            {open === 'language' && <div id="gyned-language-options" className="absolute right-0 top-full z-50 mt-1 w-44 rounded-lg border border-soft-grey bg-white p-2 text-deep-charcoal shadow-xl">
+            {open === 'language' && <div id="gyned-language-options" className="absolute inset-x-4 top-full z-50 mt-1 sm:left-auto sm:right-0 sm:w-44 rounded-lg border border-soft-grey bg-white p-2 text-deep-charcoal shadow-xl">
               <button type="button" onClick={() => { onSelectLanguage('en'); setOpen(null); }} className={option}>English {currentLanguage === 'en' && <Check aria-hidden="true" className="size-4 text-gyned-blue" />}</button>
               <button type="button" disabled className="min-h-10 w-full px-3 text-left text-xs text-slate-grey">Français — planned</button>
               <button type="button" disabled className="min-h-10 w-full px-3 text-left text-xs text-slate-grey">Português — planned</button>
