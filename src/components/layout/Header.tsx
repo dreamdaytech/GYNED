@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Search, Menu, X, ChevronDown, Heart, ArrowRight } from 'lucide-react';
+import { Button } from '../ui/Button';
 import { Logo } from '../branding/Logo';
 
 interface HeaderProps {
@@ -24,7 +25,7 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onNavigate, onOpenSe
         { id: 'founder', label: "Founder's Message" },
         { id: 'leadership', label: 'Governance & Leadership' },
         { id: 'team', label: 'Our Team' },
-        { id: 'strategic-plan', label: 'Strategic Plan 2030' },
+        { id: 'strategic-plan', label: 'Strategic Plan' },
         { id: 'partners', label: 'Our Partners' },
       ]
     },
@@ -85,14 +86,14 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onNavigate, onOpenSe
   ];
 
   return (
-    <header className="sticky top-0 z-40 bg-white shadow-md border-b border-slate-100">
+    <header className="sticky top-0 z-40 bg-white border-b border-soft-grey">
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between gap-3 min-h-20">
           {/* Logo */}
           <Logo onClick={() => onNavigate('home')} />
 
           {/* Desktop Navigation */}
-          <nav className="hidden xl:flex items-center gap-1">
+          <nav className="hidden 2xl:flex items-center gap-1">
             {navItems.map((item) => (
               <div
                 key={item.id}
@@ -146,18 +147,16 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onNavigate, onOpenSe
               <Search className="w-5 h-5" />
             </button>
 
-            <button
-              onClick={() => onNavigate('donate')}
-              className="hidden sm:flex items-center gap-2 bg-gyned-blue hover:bg-blue-700 text-white px-5 py-2.5 rounded-lg font-bold text-sm shadow-md hover:shadow-lg transition-all"
+            <Button onClick={() => onNavigate('donate')} className="hidden sm:inline-flex"
             >
               <Heart className="w-4 h-4 fill-white" />
               <span>Donate</span>
-            </button>
+            </Button>
 
             {/* Mobile menu button */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="xl:hidden p-2.5 text-slate-700 hover:bg-slate-100 rounded-lg"
+              className="2xl:hidden p-2.5 text-slate-700 hover:bg-slate-100 rounded-lg"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
@@ -167,7 +166,7 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onNavigate, onOpenSe
 
       {/* Mobile Navigation Drawer */}
       {mobileMenuOpen && (
-        <div className="xl:hidden bg-white border-t border-slate-200 px-4 py-6 max-h-[80vh] overflow-y-auto shadow-2xl">
+        <div className="2xl:hidden bg-white border-t border-slate-200 px-4 py-6 max-h-[80vh] overflow-y-auto shadow-2xl">
           <div className="flex flex-col gap-3">
             {navItems.map((item) => (
               <div key={item.id} className="flex flex-col">
