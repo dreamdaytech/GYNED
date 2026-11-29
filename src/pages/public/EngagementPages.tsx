@@ -68,6 +68,7 @@ export const EngagementPages: React.FC<EngagementPageProps> = ({ pageType, onNav
               {pageType === 'become-partner' && 'Partnership Proposal Form'}
             </h2>
 
+            <p role="note" className="mb-5 text-sm text-slate-600">Design preview only. Do not enter real personal or payment information.</p>
             <form onSubmit={handleSubmit} className="flex flex-col gap-6">
               {pageType === 'donate' && (
                 <div className="flex flex-col gap-2">
@@ -147,7 +148,7 @@ export const EngagementPages: React.FC<EngagementPageProps> = ({ pageType, onNav
                 className="bg-gyned-blue hover:bg-blue-600 text-white font-bold py-4 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2 text-base mt-2"
               >
                 <span>
-                  {pageType === 'donate' ? `Preview ${formData.amount} contribution` : 'Preview form — no submission'}
+                  {pageType === 'donate' ? `Preview USD ${formData.amount} contribution` : 'Preview form — no submission'}
                 </span>
                 <Send className="w-4 h-4" />
               </button>
