@@ -13,11 +13,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectCountry 
     <div className="flex flex-col min-h-screen">
       
       {/* SECTION 02 — Hero Section */}
-      <section className="relative bg-[#152339] text-white overflow-hidden py-24 lg:py-32">
+      <section className="relative bg-deep-charcoal text-white overflow-hidden py-24 lg:py-32">
         <div className="absolute inset-0 z-0 opacity-30 mix-blend-overlay">
           <img
             src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=1920&q=80"
-            alt="GYNED Youth Development"
+            alt="Illustrative youth development photograph"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -58,7 +58,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectCountry 
       </section>
 
       {/* SECTION 03 — Impact at a Glance */}
-      <section className="bg-white py-16 border-b border-slate-100 shadow-sm relative z-20 -mt-10 mx-4 sm:mx-8 rounded-2xl max-w-7xl lg:mx-auto">
+      <section className="bg-light-blue gyned-section border-b border-soft-grey">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-10">
             <h2 className="text-xs font-bold text-gyned-blue uppercase tracking-widest">Our Reach & Scale</h2>
@@ -68,37 +68,37 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectCountry 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
             <div className="p-4 rounded-xl bg-blue-50/50 border border-blue-100 flex flex-col items-center">
               <Globe className="w-8 h-8 text-gyned-blue mb-2" />
-              <span className="text-3xl font-extrabold text-gyned-navy font-['Manrope']">{IMPACT_STATS.countriesOfOperation}</span>
+              <span className="text-3xl font-extrabold text-gyned-navy font-['Manrope']">{import.meta.env.DEV ? IMPACT_STATS.countriesOfOperation : '—'}</span>
               <span className="text-xs text-slate-600 font-medium mt-1">Countries of Operation</span>
             </div>
 
             <div className="p-4 rounded-xl bg-blue-50/50 border border-blue-100 flex flex-col items-center">
               <Users className="w-8 h-8 text-gyned-blue mb-2" />
-              <span className="text-3xl font-extrabold text-gyned-navy font-['Manrope']">{(IMPACT_STATS.youngPeopleEmpowered / 1000).toFixed(0)}K+</span>
+              <span className="text-3xl font-extrabold text-gyned-navy font-['Manrope']">{import.meta.env.DEV ? (IMPACT_STATS.youngPeopleEmpowered / 1000).toFixed(0) + 'K+' : '—'}</span>
               <span className="text-xs text-slate-600 font-medium mt-1">Young People Empowered</span>
             </div>
 
             <div className="p-4 rounded-xl bg-blue-50/50 border border-blue-100 flex flex-col items-center">
               <Building2 className="w-8 h-8 text-gyned-blue mb-2" />
-              <span className="text-3xl font-extrabold text-gyned-navy font-['Manrope']">{IMPACT_STATS.communitiesReached}</span>
+              <span className="text-3xl font-extrabold text-gyned-navy font-['Manrope']">{import.meta.env.DEV ? IMPACT_STATS.communitiesReached : '—'}</span>
               <span className="text-xs text-slate-600 font-medium mt-1">Communities Reached</span>
             </div>
 
             <div className="p-4 rounded-xl bg-blue-50/50 border border-blue-100 flex flex-col items-center">
               <Briefcase className="w-8 h-8 text-gyned-blue mb-2" />
-              <span className="text-3xl font-extrabold text-gyned-navy font-['Manrope']">{IMPACT_STATS.projectsImplemented}</span>
+              <span className="text-3xl font-extrabold text-gyned-navy font-['Manrope']">{import.meta.env.DEV ? IMPACT_STATS.projectsImplemented : '—'}</span>
               <span className="text-xs text-slate-600 font-medium mt-1">Projects Implemented</span>
             </div>
 
             <div className="p-4 rounded-xl bg-blue-50/50 border border-blue-100 flex flex-col items-center">
               <Award className="w-8 h-8 text-gyned-blue mb-2" />
-              <span className="text-3xl font-extrabold text-gyned-navy font-['Manrope']">{IMPACT_STATS.developmentPartners}</span>
+              <span className="text-3xl font-extrabold text-gyned-navy font-['Manrope']">{import.meta.env.DEV ? IMPACT_STATS.developmentPartners : '—'}</span>
               <span className="text-xs text-slate-600 font-medium mt-1">Development Partners</span>
             </div>
 
             <div className="p-4 rounded-xl bg-blue-50/50 border border-blue-100 flex flex-col items-center">
               <Sparkles className="w-8 h-8 text-gyned-blue mb-2" />
-              <span className="text-3xl font-extrabold text-gyned-navy font-['Manrope']">{IMPACT_STATS.yearsOfOperation}</span>
+              <span className="text-3xl font-extrabold text-gyned-navy font-['Manrope']">{import.meta.env.DEV ? IMPACT_STATS.yearsOfOperation : '—'}</span>
               <span className="text-xs text-slate-600 font-medium mt-1">Years of Excellence</span>
             </div>
           </div>
@@ -118,7 +118,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectCountry 
                 Rooted in Sierra Leone with a rapidly expanding international footprint across Africa, the Global Youth Network for Empowerment and Development (GYNED) is dedicated to unlocking the immense potential of young people.
               </p>
               <p className="text-slate-600 leading-relaxed text-base">
-                We believe sustainable development requires local leadership, digital innovation, economic inclusion, and active civic participation. By collaborating with governments, UN agencies, international donors, and grassroots communities, GYNED builds pathways to lasting prosperity.
+                We believe sustainable development requires local leadership, digital innovation, economic inclusion, and active civic participation. GYNED aims to build partnerships that support inclusive opportunities and lasting development.
               </p>
               <div className="pt-2">
                 <button
@@ -135,7 +135,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectCountry 
               <div className="absolute -inset-4 bg-gyned-blue/10 rounded-3xl transform -rotate-2"></div>
               <img
                 src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1000&q=80"
-                alt="GYNED community empowerment"
+                alt="Illustrative community development photograph"
                 className="relative rounded-2xl shadow-xl w-full h-[400px] object-cover"
               />
             </div>
@@ -390,7 +390,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectCountry 
       </section>
 
       {/* SECTION 15 & 16 — Get Involved & Newsletter */}
-      <section className="py-20 bg-[#152339] text-white">
+      <section className="py-20 bg-deep-charcoal text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-8 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           
           <div className="flex flex-col gap-6">
@@ -416,7 +416,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectCountry 
             <h3 className="text-2xl font-extrabold font-['Manrope'] mb-2">Stay Connected. Stay Inspired.</h3>
             <p className="text-slate-300 text-sm mb-6">Receive quarterly impact reports, policy briefs, and updates on GYNED programmes across Africa.</p>
             
-            <form onSubmit={(e) => { e.preventDefault(); alert('Thank you for subscribing to GYNED Global Newsletter.'); }} className="flex flex-col sm:flex-row gap-3">
+            <form onSubmit={(e) => { e.preventDefault(); alert('Newsletter is not connected. No information has been submitted.'); }} className="flex flex-col sm:flex-row gap-3">
               <input
                 type="email"
                 placeholder="Enter your email address"

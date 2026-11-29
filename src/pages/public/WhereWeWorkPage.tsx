@@ -16,7 +16,7 @@ export const WhereWeWorkPage: React.FC<WhereWeWorkPageProps> = ({ onNavigate, on
           <span className="text-xs font-bold text-blue-400 uppercase tracking-widest">Global & Regional Footprint</span>
           <h1 className="text-4xl sm:text-5xl font-extrabold mt-2 font-['Manrope']">Where We Work</h1>
           <p className="text-slate-300 text-lg mt-4 max-w-2xl">
-            GYNED operates across West and East Africa, with international headquarters in Freetown, Sierra Leone, and active country offices.
+            GYNED is rooted in Sierra Leone. Additional country operations will be listed after organizational confirmation.
           </p>
         </div>
       </div>

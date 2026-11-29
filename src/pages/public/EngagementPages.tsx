@@ -22,9 +22,9 @@ export const EngagementPages: React.FC<EngagementPageProps> = ({ pageType, onNav
           <div className="w-16 h-16 bg-emerald-100 text-growth-green rounded-full flex items-center justify-center mx-auto mb-6">
             <CheckCircle2 className="w-10 h-10" />
           </div>
-          <h2 className="text-2xl font-extrabold text-gyned-navy font-['Manrope'] mb-2">Submission Successful</h2>
+          <h2 className="text-2xl font-extrabold text-gyned-navy font-['Manrope'] mb-2">Preview only — not submitted</h2>
           <p className="text-slate-600 text-sm mb-8 leading-relaxed">
-            Thank you, {formData.name || 'Friend'}. Your submission has been securely received by the GYNED Global Secretariat. Our team will review and respond shortly.
+            This interface is a design preview. Nothing was sent, saved or charged.
           </p>
           <button
             onClick={() => { setSubmitted(false); onNavigate('home'); }}
@@ -62,12 +62,13 @@ export const EngagementPages: React.FC<EngagementPageProps> = ({ pageType, onNav
           
           <div className="lg:col-span-2 bg-white p-8 sm:p-12 rounded-2xl shadow-sm border border-slate-200">
             <h2 className="text-2xl font-extrabold text-gyned-navy font-['Manrope'] mb-6">
-              {pageType === 'donate' && 'Secure Donation Form'}
+              {pageType === 'donate' && 'Donation Form Preview'}
               {pageType === 'contact' && 'Send Us a Message'}
               {pageType === 'volunteer' && 'Volunteer Application Form'}
               {pageType === 'become-partner' && 'Partnership Proposal Form'}
             </h2>
 
+            <p role="note" className="mb-5 text-sm text-slate-600">Design preview only. Do not enter real personal or payment information.</p>
             <form onSubmit={handleSubmit} className="flex flex-col gap-6">
               {pageType === 'donate' && (
                 <div className="flex flex-col gap-2">
@@ -147,7 +148,7 @@ export const EngagementPages: React.FC<EngagementPageProps> = ({ pageType, onNav
                 className="bg-gyned-blue hover:bg-blue-600 text-white font-bold py-4 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2 text-base mt-2"
               >
                 <span>
-                  {pageType === 'donate' ? `Proceed with $${formData.amount} Contribution` : 'Submit Enquiry to GYNED Secretariat'}
+                  {pageType === 'donate' ? `Preview USD ${formData.amount} contribution` : 'Preview form — no submission'}
                 </span>
                 <Send className="w-4 h-4" />
               </button>
@@ -160,24 +161,24 @@ export const EngagementPages: React.FC<EngagementPageProps> = ({ pageType, onNav
               
               <div className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-gyned-blue shrink-0 mt-0.5" />
-                <span className="text-xs text-slate-700 leading-relaxed">44 Wilkinson Road, Freetown, Sierra Leone</span>
+                <span className="text-xs text-slate-700 leading-relaxed">Sierra Leone — office details awaiting confirmation</span>
               </div>
 
               <div className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-gyned-blue shrink-0" />
-                <span className="text-xs text-slate-700">+232 76 000 000</span>
+                <span className="text-xs text-slate-700">Awaiting confirmation</span>
               </div>
 
               <div className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-gyned-blue shrink-0" />
-                <span className="text-xs text-slate-700">info@gyned.org</span>
+                <span className="text-xs text-slate-700">Awaiting confirmation</span>
               </div>
             </div>
 
             <div className="bg-gyned-navy text-white p-6 rounded-2xl shadow">
               <h3 className="font-bold text-base mb-2 font-['Manrope']">Financial Transparency</h3>
               <p className="text-slate-300 text-xs leading-relaxed mb-4">
-                GYNED adheres to the highest standards of international financial accountability, safeguarding, and transparent donor reporting.
+                Payment and reporting arrangements will be confirmed before launch.
               </p>
               <button onClick={() => onNavigate('privacy')} className="text-xs text-blue-300 font-bold hover:underline">
                 Read Safeguarding & Accountability Policies →

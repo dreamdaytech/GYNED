@@ -30,7 +30,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 Founded in Sierra Leone, the Global Youth Network for Empowerment and Development (GYNED) was established with a singular conviction: that Africa’s youth represent the continent’s most valuable catalyst for sustainable transformation, economic growth, and democratic resilience.
               </p>
               <p className="text-slate-600 leading-relaxed">
-                Over the past decade, GYNED has expanded its operations from local grassroots youth clubs in Freetown across all 16 districts of Sierra Leone and into neighboring West African countries including Liberia, Ghana, and Nigeria, establishing robust institutional partnerships with governments, ECOWAS, the United Nations, and international philanthropic foundations.
+                GYNED is rooted in Sierra Leone and is preparing for international expansion. Additional countries, partnerships and governance details will be published following organizational confirmation.
               </p>
             </div>
 
@@ -81,7 +81,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 <button onClick={() => onNavigate('mission')} className="text-left py-2.5 px-3 rounded-lg hover:bg-slate-50 text-slate-700 font-medium text-sm">Mission, Vision & Values</button>
                 <button onClick={() => onNavigate('leadership')} className="text-left py-2.5 px-3 rounded-lg hover:bg-slate-50 text-slate-700 font-medium text-sm">Governance & Leadership</button>
                 <button onClick={() => onNavigate('team')} className="text-left py-2.5 px-3 rounded-lg hover:bg-slate-50 text-slate-700 font-medium text-sm">Our Team</button>
-                <button onClick={() => onNavigate('strategic-plan')} className="text-left py-2.5 px-3 rounded-lg hover:bg-slate-50 text-slate-700 font-medium text-sm">Strategic Plan 2030</button>
+                <button onClick={() => onNavigate('strategic-plan')} className="text-left py-2.5 px-3 rounded-lg hover:bg-slate-50 text-slate-700 font-medium text-sm">Strategic Plan</button>
                 <button onClick={() => onNavigate('partners')} className="text-left py-2.5 px-3 rounded-lg hover:bg-slate-50 text-slate-700 font-medium text-sm">Our Partners</button>
               </div>
             </div>

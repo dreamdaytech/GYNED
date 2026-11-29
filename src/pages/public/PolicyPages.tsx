@@ -31,8 +31,8 @@ export const PolicyPages: React.FC<PolicyPagesProps> = ({ policyType, onNavigate
           <div className="flex items-center gap-3 pb-6 border-b border-slate-100">
             <ShieldCheck className="w-8 h-8 text-gyned-blue" />
             <div>
-              <h2 className="text-xl font-extrabold text-gyned-navy font-['Manrope']">Official Institutional Policy</h2>
-              <p className="text-xs text-slate-500">Last updated: November 2026 • GYNED Secretariat Compliance Division</p>
+              <h2 className="text-xl font-extrabold text-gyned-navy font-['Manrope']">Draft layout — not an approved policy</h2>
+              <p className="text-xs text-slate-500">Organizational approval required before publication</p>
             </div>
           </div>
 
