@@ -19,8 +19,8 @@ function BrandImage({ compact = false }: { compact?: boolean }) {
       src={compact ? brand.logos.compact : brand.logos.primary}
       alt={brand.name}
       onError={() => setFailed(true)}
-      width={compact ? 512 : 1670}
-      height={compact ? 512 : 370}
+      width={compact ? 250 : 1670}
+      height={compact ? 250 : 370}
       className={compact ? 'w-12 h-12 object-contain' : 'w-auto h-auto max-h-14 max-w-full object-contain'}
     />
   );
