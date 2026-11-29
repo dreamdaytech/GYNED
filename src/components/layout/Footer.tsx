@@ -22,15 +22,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <a href="https://www.facebook.com/GYNEDSL" target="_blank" rel="noreferrer" className="w-9 h-9 rounded-full bg-slate-800 hover:bg-gyned-blue flex items-center justify-center text-white transition-colors">
                 <Facebook className="w-4 h-4" />
               </a>
-              <a href="https://twitter.com/GYNED_Global" target="_blank" rel="noreferrer" className="w-9 h-9 rounded-full bg-slate-800 hover:bg-gyned-blue flex items-center justify-center text-white transition-colors">
-                <Twitter className="w-4 h-4" />
-              </a>
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="w-9 h-9 rounded-full bg-slate-800 hover:bg-gyned-blue flex items-center justify-center text-white transition-colors">
-                <Linkedin className="w-4 h-4" />
-              </a>
-              <a href="https://youtube.com" target="_blank" rel="noreferrer" className="w-9 h-9 rounded-full bg-slate-800 hover:bg-gyned-blue flex items-center justify-center text-white transition-colors">
-                <Youtube className="w-4 h-4" />
-              </a>
             </div>
           </div>
 
@@ -41,7 +32,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <li><button onClick={() => onNavigate('about')} className="hover:text-white transition-colors">About GYNED</button></li>
               <li><button onClick={() => onNavigate('mission')} className="hover:text-white transition-colors">Mission & Values</button></li>
               <li><button onClick={() => onNavigate('leadership')} className="hover:text-white transition-colors">Governance & Leadership</button></li>
-              <li><button onClick={() => onNavigate('strategic-plan')} className="hover:text-white transition-colors">Strategic Plan 2030</button></li>
+              <li><button onClick={() => onNavigate('strategic-plan')} className="hover:text-white transition-colors">Strategic Plan</button></li>
               <li><button onClick={() => onNavigate('partners')} className="hover:text-white transition-colors">Our Partners</button></li>
             </ul>
           </div>
@@ -64,15 +55,15 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <ul className="flex flex-col gap-3 text-sm">
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-gyned-blue shrink-0 mt-1" />
-                <span>44 Wilkinson Road, Freetown, Sierra Leone</span>
+                <span>Sierra Leone</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-gyned-blue shrink-0" />
-                <span>+232 76 000 000</span>
+                <span>Awaiting confirmation</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-gyned-blue shrink-0" />
-                <span>info@gyned.org</span>
+                <span>Awaiting confirmation</span>
               </li>
               <li className="pt-2">
                 <button
