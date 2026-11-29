@@ -2,14 +2,9 @@
 
 Official primary colour: #0467B0. Supporting colours are provisional; Tailwind v4 tokens live in src/index.css. Manrope headings and Inter body type. White editorial surfaces, blue calls to action, navy typography, selective green accent. Use accessible focus states, reduced motion, reusable Button and Logo components, and responsive layouts.
 
-## Original branding assets (required before visual sign-off)
+## Official branding assets
 
-Upload the supplied unchanged files under public/assets/branding/:
-- GYN New Logo(1).png → gyned-primary.png
-- Global Youth Network Logo(1).jpg → gyned-alternative.jpg
-- GYN New Logo with no background-.png → gyned-emblem.png
-
-The logo component uses the primary logo on desktop, compact emblem on mobile, and a white container in the footer. Until assets are uploaded, it falls back to text. No replacement logo is invented.
+The three official logo variants are stored in `public/assets/branding/`. See that directory's README for provenance and dimensions. They were imported unchanged from gyned.org after comparison against the supplied artwork. The logo component uses the horizontal logo on desktop, compact emblem on mobile, and a white container in the footer. Text fallback is reserved for failed image loads.
 
 ## Design preview restrictions
 
