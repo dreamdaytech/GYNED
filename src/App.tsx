@@ -27,12 +27,14 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  if (activePage === 'admin') {
+  if (activePage === 'admin' && import.meta.env.DEV) {
     return <AdminDashboard onExitAdmin={() => setActivePage('home')} />;
   }
 
   return (
     <div className="min-h-screen flex flex-col bg-cloud-white text-slate-800 font-['Inter']">
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] bg-white text-gyned-blue px-4 py-2">Skip to content</a>
+      <div role="note" className="bg-light-blue text-deep-blue border-b border-soft-grey text-center text-xs px-4 py-2">Design preview — content is illustrative and awaiting GYNED approval. Forms and payments are not connected.</div>
       {/* Top Utility Bar */}
       <TopUtilityBar
         countries={INITIAL_COUNTRIES}
@@ -42,7 +44,7 @@ export default function App() {
           if (country) setActivePage('country-detail');
           else setActivePage('home');
         }}
-        onOpenAdmin={() => setActivePage('admin')}
+        onOpenAdmin={() => { if (import.meta.env.DEV) setActivePage('admin'); }}
         currentLanguage={currentLanguage}
         onSelectLanguage={setCurrentLanguage}
       />
@@ -55,7 +57,7 @@ export default function App() {
       />
 
       {/* Page Content Router */}
-      <main className="flex-grow">
+      <main id="main-content" className="flex-grow">
         {activePage === 'home' && (
           <HomePage
             onNavigate={handleNavigate}
@@ -114,7 +116,7 @@ export default function App() {
               <span className="text-xs font-bold text-gyned-blue uppercase tracking-widest">GYNED Global Portal</span>
               <h2 className="text-2xl font-extrabold text-gyned-navy font-['Manrope'] mt-2 capitalize">{activePage.replace(/-/g, ' ')}</h2>
               <p className="text-slate-600 text-sm mt-3 leading-relaxed">
-                This official section is fully configured in the GYNED Global content architecture and administration dashboard.
+                This section is being prepared. Approved organizational content will be added before launch.
               </p>
               <div className="mt-8 flex justify-center gap-4">
                 <button
