@@ -5,9 +5,9 @@ Official primary colour: #0467B0. Supporting colours are provisional; Tailwind v
 ## Original branding assets (required before visual sign-off)
 
 Upload the supplied unchanged files under public/assets/branding/:
-- GYN New Logo.png → gyned-primary.png
-- Global Youth Network Logo.jpg → gyned-alternative.jpg
-- Global Youth Network - Logo.jpg → gyned-emblem.jpg
+- GYN New Logo(1).png → gyned-primary.png
+- Global Youth Network Logo(1).jpg → gyned-alternative.jpg
+- GYN New Logo with no background-.png → gyned-emblem.png
 
 The logo component uses the primary logo on desktop, compact emblem on mobile, and a white container in the footer. Until assets are uploaded, it falls back to text. No replacement logo is invented.
 
