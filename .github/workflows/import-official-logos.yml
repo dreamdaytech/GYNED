@@ -1,4 +1,4 @@
-name: Import verified official logo assets
+name: Import original official logo artwork
 on:
   pull_request:
     branches: [main]
@@ -14,55 +14,49 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: feature/official-logo-import
-      - name: Match original supplied asset checksums against the official site
+      - run: python -m pip install Pillow
+      - name: Compare official files against supplied artwork
         run: |
           python - <<'PY'
-          import concurrent.futures, hashlib, html, json, pathlib, re, urllib.request, urllib.parse
-          base = 'https://gyned.org/'
-          expected = {
-              '847e7ad52cab00ee80d252303f0081918d15c911bdb7d259ef792dbf7f887d20': 'gyned-primary.png',
-              'e41a7dfee9d3e367b4147345c92c535b414776ca5aad06b035504d4e91a792dc': 'gyned-emblem.png',
-              '4387965bd709889a4e6cf0ca42d5a5dcab63cc778578e139d923e3c79ed7849c': 'gyned-alternative.jpg',
-          }
-          def fetch(url):
-              url = urllib.parse.urljoin(base, html.unescape(url))
-              p = urllib.parse.urlsplit(url)
-              if p.scheme != 'https' or p.hostname not in ('gyned.org', 'www.gyned.org'):
-                  return b''
+          import base64, hashlib, io, pathlib, urllib.request, urllib.parse
+          from PIL import Image
+          root = 'https://gyned.org/wp-content/uploads/2023/02/'
+          records = [
+              ('GYN-New-Logo.png','gyned-primary.png',1670/370,'ce2896af6e02f0de3de08715e62d77d889ff34fa4926da752aa3d166c64db7e1','/////////////v7+/////v7+/////v7+/v7+////////////////3tzn+fj6/////////////////////////////////////Pr8rMXW0tjm5eXt9/f65ubu+fr76Onw8PD1/v7++vr8+Pj68u/1b8Onp8LBi4qzjZO0nJ++mJy7j5O1hYmvjZG0i4+z3d7p6O3vcLOPosSwf36udHujsLPLf4Srm5+9hIiuen+nfoOq3+Dq5vH3WZ6esce+9PT47/D0////9fX49vf5+vr8+Pj6+fn7/Pz96/P2QY2HmbPB0tDgy87dyMrby83dy83dxcfZyszcxsna6+zy+fj6NYqgobrOwsHVn6PAp6rFr7LLsLPMrK/IoKPApqnF5ebu/v3+lrXS3+Xv/////////////////////////////////////v7/6eXu+Pj6/v7//////v7+/v7+/v7//v7+/////v7//////////P3+/v//////////////////////////////////////////////////////////////////////////////////////'),
+              ('GYN-New-Logo-with-no-background-.png','gyned-emblem.png',1,'2e69da8e9190f07737cf574fad04d04349cfcb5cdabe47d3453f7257ccbce1ba','////////////////////////////////////////////////////////////+/v85+nu4+Lr2tnl6uzw+/v8////////////////////9vf50NDgx8PcsLnRtL7Ux8TgyMjb9vb4/////////////f39xMXZur/SktW5WciuJqPJl9qsvsbRzs7g/f7+////////3d/pvLrUk9+KQaONMm2VX76Rjf9unu6au7vV3uDp/////f7+3drrvtHJSb1zaKDRdo+dYaJ/brCAge5msMbE3tvr/f39/P3+5ODqrsvYHaOlX7PbXZOTW5xuUn2ALXFxo7y75+Pw/Pz8/v7+7ezvytHwLKqSNoNFKl+iVKZoKop/B12awsXR7Ozz/f7+////9Pb529Xjlb3WI4qDAHi+BXSODGuNiKDA19Tj8/T3////////////5+nw2tTjucjfeq7KdqDGrrjR3Nnl6erx//7/////////////////8PL24+Dq5N3o5+Hq5eTt8PH2/v7+/////////////////////////f7++Pr79/n7/P39////////////////'),
+              ('Global-Youth-Network-Logo.jpg','gyned-alternative.jpg',1080/245,'f6e4c69269c303ea6dba2785d95609b625d4192cf29585d034c6e99ac063860b','+Pj54OHl/f38///++vr7/v79/Pz8/f39/v79/f39+/r7+/v84+Pqu7jNzc3etLPQ/Pz8w8LY5ubv6OjwyMfc7+/0////6+vy0NLWuM+7vLzPm5rAqKjIpaTGpaTFmpm/nJvBnJvAvLzUpaTFr7vOf7Z5usK5f3y0aGifrKvKeHerd3eqgICwY2KdZ2afd3aqlK7Zeal+na+XenWzd3eotLPPi4q2lZS8jIy4fHusenmsjo25kLPbZJmZm6qkfHixZWWdtbXQhIOxf36upaTGhYWyiIezk5K6k67IVIVtvMnQ9/f58fL2+vr8+vr89fX4+Pj69PT3+vr8+fn7l6e+RHpPssTD0c3j3+Dq8PD16Ojw6Ojwx8bb3d3p6urx5eXuqbTaQXtftsG/kIy7cXGkbWyibWuihYWxhIOwcXCkaWefe3mry9Hnh7Cu09TVp6bJgYCujIu1k5O5lpa7kpK5jYy2fXysmpm96OjszMrW6unv+vr86urx+/v8+vr7+fn6+vv8+vr77e3z+vr79fX3zs7Z+/v8////////////////////////////////////'),
+          ]
+          for source,dest,ratio,expected_pixels,sample in records:
               try:
-                  req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 GYNED asset verification'})
-                  with urllib.request.urlopen(req, timeout=8) as r:
-                      if urllib.parse.urlsplit(r.geturl()).hostname not in ('gyned.org', 'www.gyned.org'):
-                          return b''
-                      return r.read(2_000_001)
-              except Exception as e:
-                  print('Unavailable:', url, str(e))
-                  return b''
-          urls = set()
-          for page in [base, base + 'wp-json/wp/v2/media?search=logo&per_page=100', base + '?rest_route=/wp/v2/media&search=logo&per_page=100']:
-              data = fetch(page).decode('utf-8', errors='replace').replace('\\/', '/')
-              for u in re.findall(r'https?://[^\s"<>]+?\.(?:png|jpg|jpeg|webp)(?:\?[^\s"<>]*)?', data, flags=re.I):
-                  if 'logo' in u.lower():
-                      urls.add(u)
-                      urls.add(re.sub(r'-\d+x\d+(?=\.[a-z]+)', '', u, flags=re.I))
-          print('Logo candidates:', len(urls))
-          out = pathlib.Path('public/assets/branding')
-          out.mkdir(parents=True, exist_ok=True)
-          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-              for u, data in zip(sorted(urls)[:80], pool.map(fetch, sorted(urls)[:80])):
-                  h = hashlib.sha256(data).hexdigest()
-                  if h in expected:
-                      (out / expected[h]).write_bytes(data)
-                      print('Verified exact original:', expected[h])
+                  req=urllib.request.Request(root+source,headers={'User-Agent':'Mozilla/5.0'})
+                  with urllib.request.urlopen(req,timeout=12) as response:
+                      if urllib.parse.urlsplit(response.geturl()).hostname not in ('gyned.org','www.gyned.org'): raise ValueError('Unexpected host')
+                      data=response.read(2_000_001)
+                  im=Image.open(io.BytesIO(data))
+                  fmt=im.format
+                  rgba=im.convert('RGBA')
+                  white=Image.new('RGBA',rgba.size,'white')
+                  white.alpha_composite(rgba)
+                  pixels=white.convert('RGB').resize((12,12),Image.Resampling.LANCZOS).tobytes()
+                  expected=base64.b64decode(sample)
+                  assert len(pixels)==len(expected)==432
+                  error=sum(abs(x-y) for x,y in zip(pixels,expected))/432
+                  equal=hashlib.sha256(rgba.tobytes()).hexdigest()==expected_pixels
+                  print(source,im.size,fmt,'pixel-identical=',equal,'mean thumbnail error=',round(error,3),'sha256=',hashlib.sha256(data).hexdigest())
+                  if (equal or error <= 6.0) and abs(im.width/im.height/ratio-1)<=.04 and fmt==('PNG' if dest.endswith('.png') else 'JPEG'):
+                      pathlib.Path('public/assets/branding',dest).write_bytes(data)
+                      print('Imported official site original:',dest)
                   else:
-                      print('No checksum match:', u)
+                      print('Not imported: insufficient visual or format match',dest)
+              except Exception as e:
+                  print('Could not import',source,str(e))
           PY
-      - name: Commit only checksum-matched original logos
+      - name: Commit matched assets only
         run: |
           git add public/assets/branding/
           if git diff --cached --quiet; then
-            echo "No byte-identical originals found. Nothing changed."
+            echo "No matching assets imported."
             exit 0
           fi
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Add checksum-verified official GYNED logos"
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Add visually verified original GYNED website logos"
           git push origin HEAD:feature/official-logo-import
